@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-27T23:37:59+00:00",
+  "generated_at": "2026-12-01T05:58:15+00:00",
   "tone": {
-    "SPY": 1.62,
-    "QQQ": 2.69
+    "SPY": 0.63,
+    "QQQ": 1.1
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,206 +10,206 @@
   },
   "movers_ranked": [
     {
-      "symbol": "SNDK",
-      "pct": 15.96,
-      "price": 85.36,
+      "symbol": "DRAM",
+      "pct": 8.94,
+      "price": 40.93,
       "news": [
         {
-          "headline": "Stock Market Today: Indexes Log Best Thanksgiving Week In 18 Years",
-          "url": "https://finnhub.io/api/news?id=126cc66e9d953c9bb16d9401242ac8190d5d0bd2982e39f54e833a14a4715a66"
+          "headline": "The Bottom Is Not Close To Being In For Micron",
+          "url": "https://finnhub.io/api/news?id=131182c231db602c3ac3509be7dc3bee46762b2903da313e3bd0fd22bfb591bc"
         },
         {
-          "headline": "SanDisk Stocks Jump 12.85% After Kioxia and Nvidia Stretch GPU Memory With SSDs",
-          "url": "https://finnhub.io/api/news?id=5ca0463ab071f1bcec909b69f2637bff9edbcc17b1483657f8bc23200824a39a"
+          "headline": "3 Stocks I'm Buying After Chip Stocks Tanked",
+          "url": "https://finnhub.io/api/news?id=a79dd5ab3275648e70e014896411c74bdce693c0579200bd28763e6f73b30cb0"
         }
       ]
     },
     {
-      "symbol": "ALAB",
-      "pct": 8.67,
-      "price": 206.84,
+      "symbol": "GOOG",
+      "pct": 7.1,
+      "price": 291.78,
       "news": [
         {
-          "headline": "Astera Labs is suddenly back in the AI spotlight after rough patch",
-          "url": "https://finnhub.io/api/news?id=8ad8b70241a8b37274e105917b08c2e57c2d65455c62506e7cc9d1adc5a32409"
+          "headline": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+          "url": "https://finnhub.io/api/news?id=fbc7333d4914637662b3dca2bae17fec5652d74e350b8e63536d05d0cb0efca3"
         },
         {
-          "headline": "MRVL to Post Q3 Earnings: Time to Buy, Sell or Hold the Stock?",
-          "url": "https://finnhub.io/api/news?id=e23df4c036b7f6631978e487d65e10ccf6b349c53ae242be9ed8aa6df34a1acf"
+          "headline": "How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO",
+          "url": "https://finnhub.io/api/news?id=f0787de0c3730a817da7360731daadf9f07badc5a84ee9a5ccba951ef435130b"
         }
       ]
     },
     {
       "symbol": "LITE",
-      "pct": 7.98,
-      "price": 514.63,
+      "pct": 7.02,
+      "price": 550.74,
       "news": [
         {
-          "headline": "Astera Labs is suddenly back in the AI spotlight after rough patch",
-          "url": "https://finnhub.io/api/news?id=8ad8b70241a8b37274e105917b08c2e57c2d65455c62506e7cc9d1adc5a32409"
+          "headline": "Lumentum Holdings Inc. (LITE) is Officially the #29 Stock Among Hedge Funds",
+          "url": "https://finnhub.io/api/news?id=6d5269eb6040809a5be52a8ddc4fc22ad91167158886cacbcfe6969990bd5fc3"
         },
         {
-          "headline": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
-          "url": "https://finnhub.io/api/news?id=54e3273e938108f4ee02f8dacd701b612b978eb5adb3182752152333214868b4"
-        }
-      ]
-    },
-    {
-      "symbol": "DRAM",
-      "pct": 7.87,
-      "price": 37.57,
-      "news": [
-        {
-          "headline": "December Might Bring More Pain Than Gain",
-          "url": "https://finnhub.io/api/news?id=c7caf05fb8e5959f0bc487ac4840f5b7e14839f772c11de075196a2593567eab"
-        },
-        {
-          "headline": "Reported November 25, Kioxia And Nvidia Partner To Expand Effective High-Bandwidth Memory Capacity With SSDs",
-          "url": "https://finnhub.io/api/news?id=05b41b74041095e3de7cf8941544334f9d5ae39bad7aa10acf8237579093ad53"
+          "headline": "Marvell vs. Credo Technology: Is Either AI Stock a Buy as Earnings Approach?",
+          "url": "https://finnhub.io/api/news?id=ba1c62536f9cf0d79273b316eb253450fbb3f16b5c4eed52074a52c6047c495d"
         }
       ]
     },
     {
       "symbol": "MU",
-      "pct": 7.6,
-      "price": 646.95,
+      "pct": 6.73,
+      "price": 690.46,
       "news": [
         {
-          "headline": "Micron Stocks Climb 4.29% as Chip Rebound Meets Tight 2027 Memory Supply",
-          "url": "https://finnhub.io/api/news?id=20e73f7fc5269787b22c8c103ae0cd47e5ef692512023efe37d4c3ebb43a401a"
+          "headline": "Micron Technology (MU) is Officially the #10 Stock Among Hedge Funds",
+          "url": "https://finnhub.io/api/news?id=f32171370c793e84197ce446cb6d4bb52b9d7f2d83d8f9d75f5a802df4ea739e"
         },
         {
-          "headline": "Jim Cramer Is Still Bullish On These 5 Tech Stocks Despite AI Bear Market",
-          "url": "https://finnhub.io/api/news?id=aa66c798afc8263a9b4653b973996f8039704ac7c6ec480edbb30dbda5100594"
+          "headline": "Gavin Baker Says Fast Memory Expansion Would Be \u201cTerrible.\u201d Micron\u2019s Capex Is Expected to Rise 78%",
+          "url": "https://finnhub.io/api/news?id=38d9c8a6c5b5e216ea92830e113277ae32cff340ef1945e5fe6bfa43cade6138"
         }
       ]
     },
     {
-      "symbol": "MRVL",
-      "pct": 7.34,
-      "price": 140.54,
+      "symbol": "NBIS",
+      "pct": 6.56,
+      "price": 95.33,
       "news": [
         {
-          "headline": "Astera Labs is suddenly back in the AI spotlight after rough patch",
-          "url": "https://finnhub.io/api/news?id=8ad8b70241a8b37274e105917b08c2e57c2d65455c62506e7cc9d1adc5a32409"
+          "headline": "Nvidia-Backed CoreWeave May Exit Nasdaq 100; Nebius Makes The Cut",
+          "url": "https://finnhub.io/api/news?id=159af90dcef2abd8b62351eb99b7d13b4e8cc2052986919bac3c68e830bb6cb1"
         },
         {
-          "headline": "Marvell Technology (MRVL) Could Be 58% Undervalued Following Its Penguin Solutions Tie Up",
-          "url": "https://finnhub.io/api/news?id=54e3273e938108f4ee02f8dacd701b612b978eb5adb3182752152333214868b4"
+          "headline": "Nvidia-Backed CoreWeave To Exit Nasdaq 100; Nebius Makes The Cut",
+          "url": "https://finnhub.io/api/news?id=867ea666708fb2dcaa6ea518bc24ad03036ed9de72b6a601cc4683928188ab1b"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": 6.12,
+      "price": 236.6,
+      "news": [
+        {
+          "headline": "Teradyne Sees Record Backlog as AI Demand Fuels Growth Into 2027",
+          "url": "https://finnhub.io/api/news?id=2a2f3257a3d19e68cfd51dcc11598afee328d70e875acede56d8ab0f56f992c9"
+        },
+        {
+          "headline": "S&P 500 Gap Movers for November 30, 2026",
+          "url": "https://finnhub.io/api/news?id=2819425bec27b491cd63db490072e4aef05fc67bd145b602d87e9e345a8bbb42"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": 0.83,
-      "price": 358.54
+      "pct": -1.27,
+      "price": 354
     },
     "MSFT": {
-      "pct": 0.6,
-      "price": 492.85
+      "pct": -1.15,
+      "price": 487.2
     },
     "GOOG": {
-      "pct": 0.54,
-      "price": 272.44
+      "pct": 7.1,
+      "price": 291.78
     },
     "NFLX": {
-      "pct": 2.56,
-      "price": 60.93
+      "pct": 1.07,
+      "price": 61.58
     },
     "TSLA": {
-      "pct": 5.22,
-      "price": 400
+      "pct": 3.43,
+      "price": 413.73
     },
     "NVDA": {
-      "pct": 0.8,
-      "price": 150.49
+      "pct": 1.37,
+      "price": 152.55
     },
     "AMD": {
-      "pct": 4.56,
-      "price": 424.54
+      "pct": 0.76,
+      "price": 427.78
     },
     "AVGO": {
-      "pct": 3.82,
-      "price": 312.34
+      "pct": 3.83,
+      "price": 324.3
     },
     "MU": {
-      "pct": 7.6,
-      "price": 646.95
+      "pct": 6.73,
+      "price": 690.46
     },
     "INTC": {
-      "pct": 5.38,
-      "price": 57.4
+      "pct": 3.14,
+      "price": 59.2
     },
     "MRVL": {
-      "pct": 7.34,
-      "price": 140.54
+      "pct": 3.12,
+      "price": 144.93
     },
     "ARM": {
-      "pct": 6.22,
-      "price": 171.55
+      "pct": -0.13,
+      "price": 171.32
     },
     "QCOM": {
-      "pct": 6.29,
-      "price": 179.27
+      "pct": -4.76,
+      "price": 170.73
     },
     "ALAB": {
-      "pct": 8.67,
-      "price": 206.84
+      "pct": 6.0,
+      "price": 219.25
     },
     "LITE": {
-      "pct": 7.98,
-      "price": 514.63
+      "pct": 7.02,
+      "price": 550.74
     },
     "TER": {
-      "pct": 5.1,
-      "price": 222.96
+      "pct": 6.12,
+      "price": 236.6
     },
     "SNDK": {
-      "pct": 15.96,
-      "price": 85.36
+      "pct": 5.24,
+      "price": 89.83
     },
     "DRAM": {
-      "pct": 7.87,
-      "price": 37.57
+      "pct": 8.94,
+      "price": 40.93
     },
     "NOK": {
-      "pct": 3.84,
-      "price": 7.58
+      "pct": 4.35,
+      "price": 7.91
     },
     "PLTR": {
-      "pct": 5.24,
-      "price": 172.17
+      "pct": -2.2,
+      "price": 168.39
     },
     "ANET": {
-      "pct": 6.55,
-      "price": 174.73
+      "pct": 4.24,
+      "price": 182.13
     },
     "NBIS": {
-      "pct": 5.26,
-      "price": 89.46
+      "pct": 6.56,
+      "price": 95.33
     },
     "SNOW": {
-      "pct": 3.2,
-      "price": 276.29
+      "pct": 5.4,
+      "price": 291.21
     },
     "FIG": {
-      "pct": 3.62,
-      "price": 17.73
+      "pct": -3.72,
+      "price": 17.07
     },
     "UMAC": {
-      "pct": 5.51,
-      "price": 9.57
+      "pct": 4.28,
+      "price": 9.98
     },
     "RVI": {
-      "pct": 4.96,
-      "price": 18.42
+      "pct": 4.4,
+      "price": 19.23
     },
     "ROBO": {
-      "pct": 3.37,
-      "price": 67.54
+      "pct": 1.94,
+      "price": 68.85
     }
   },
   "no_data": [],
-  "usd_cad": 1.4245
+  "usd_cad": 1.4278
 }
