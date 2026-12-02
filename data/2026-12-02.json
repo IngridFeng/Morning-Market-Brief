@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-02T13:11:13+00:00",
+  "tone": {
+    "SPY": 0.84,
+    "QQQ": 1.8
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "UMAC",
+      "pct": 10.02,
+      "price": 10.98,
+      "news": [
+        {
+          "headline": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
+          "url": "https://finnhub.io/api/news?id=16b7395bbbfcb61fee9f69c05ec4fce1aa7757b181cdb6a1206268f2e9f5d162"
+        },
+        {
+          "headline": "Red Cat Had a Nasty November, but It\u2019s Up 10% Today. Is $2.50 the \u2018Permanent Floor\u2019 for RCAT Stock?",
+          "url": "https://finnhub.io/api/news?id=f7b6b4dbf21f4a1c4c13763e21aa72fd4f294f056e1eb7d970b8848153b481f3"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": 8.72,
+      "price": 103.64,
+      "news": [
+        {
+          "headline": "Stock Market News for Dec 2, 2026",
+          "url": "https://finnhub.io/api/news?id=7d924a385be31c3a22cd4680a31fbe89489fae790dde32e2c8fa4ba4637d5291"
+        },
+        {
+          "headline": "Nvidia\u2019s CFO Says It Has to \u201cBe Selective\u201d With Neoclouds. That\u2019s Bad News for CoreWeave",
+          "url": "https://finnhub.io/api/news?id=02813ebaa7be22a8e4a788454f70b4e69a8ad346c723b8efda37d444638e642c"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": 8.4,
+      "price": 463.7,
+      "news": [
+        {
+          "headline": "AMD makes a major move in its battle with Nvidia",
+          "url": "https://finnhub.io/api/news?id=4721aa04ea1d632f744fdd073256c3d1673d228d5134407ee180579dbfe2c4a1"
+        },
+        {
+          "headline": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
+          "url": "https://finnhub.io/api/news?id=ec446f414f0c9ce40911a7b93bd4d7dff48afa989f75e5b5e9ec1391cd4561fd"
+        }
+      ]
+    },
+    {
+      "symbol": "ANET",
+      "pct": 7.46,
+      "price": 195.71,
+      "news": [
+        {
+          "headline": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double",
+          "url": "https://finnhub.io/api/news?id=914e1ecf45ff5e99ed08cdb9eb7a173c97ad99ce81e07cc58f1a5adf67ed232e"
+        },
+        {
+          "headline": "Scotiabank Just Upgraded Meta and Raised Its Target to $750. Here\u2019s What Changed",
+          "url": "https://finnhub.io/api/news?id=baf124e940d2de83ffa7d9686c0785d58c6f6a1da7e5ab25e7a10d6dbc2be6ae"
+        }
+      ]
+    },
+    {
+      "symbol": "PLTR",
+      "pct": 7.22,
+      "price": 180.55,
+      "news": [
+        {
+          "headline": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
+          "url": "https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4"
+        },
+        {
+          "headline": "Palantir Unveils Major \u00a31.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
+          "url": "https://finnhub.io/api/news?id=0a7ab50bb4466ea12d3b6a7a70bb126749a8b10ebd3da15e0ed681e54bc1a0d4"
+        }
+      ]
+    },
+    {
+      "symbol": "RVI",
+      "pct": 6.5,
+      "price": 20.48,
+      "news": []
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.79,
+      "price": 351.19
+    },
+    "MSFT": {
+      "pct": -2.41,
+      "price": 475.46
+    },
+    "GOOG": {
+      "pct": 1.65,
+      "price": 296.6
+    },
+    "NFLX": {
+      "pct": -0.91,
+      "price": 61.02
+    },
+    "TSLA": {
+      "pct": 2.59,
+      "price": 424.46
+    },
+    "NVDA": {
+      "pct": 2.7,
+      "price": 156.67
+    },
+    "AMD": {
+      "pct": 8.4,
+      "price": 463.7
+    },
+    "AVGO": {
+      "pct": 5.41,
+      "price": 341.86
+    },
+    "MU": {
+      "pct": 5.96,
+      "price": 731.58
+    },
+    "INTC": {
+      "pct": 5.64,
+      "price": 62.54
+    },
+    "MRVL": {
+      "pct": 6.03,
+      "price": 153.67
+    },
+    "ARM": {
+      "pct": 4.76,
+      "price": 179.48
+    },
+    "QCOM": {
+      "pct": -0.04,
+      "price": 170.67
+    },
+    "ALAB": {
+      "pct": 3.23,
+      "price": 226.33
+    },
+    "LITE": {
+      "pct": 5.38,
+      "price": 580.35
+    },
+    "TER": {
+      "pct": 5.1,
+      "price": 248.67
+    },
+    "SNDK": {
+      "pct": 4.5,
+      "price": 93.87
+    },
+    "DRAM": {
+      "pct": 4.76,
+      "price": 42.88
+    },
+    "NOK": {
+      "pct": 2.91,
+      "price": 8.14
+    },
+    "PLTR": {
+      "pct": 7.22,
+      "price": 180.55
+    },
+    "ANET": {
+      "pct": 7.46,
+      "price": 195.71
+    },
+    "NBIS": {
+      "pct": 8.72,
+      "price": 103.64
+    },
+    "SNOW": {
+      "pct": 2.92,
+      "price": 299.72
+    },
+    "FIG": {
+      "pct": 2.28,
+      "price": 17.46
+    },
+    "UMAC": {
+      "pct": 10.02,
+      "price": 10.98
+    },
+    "RVI": {
+      "pct": 6.5,
+      "price": 20.48
+    },
+    "ROBO": {
+      "pct": 1.99,
+      "price": 70.22
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4257
+}
