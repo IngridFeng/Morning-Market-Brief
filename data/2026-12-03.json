@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-03T17:23:57+00:00",
+  "tone": {
+    "SPY": 0.1,
+    "QQQ": 1.09
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "NBIS",
+      "pct": 13.71,
+      "price": 116.35,
+      "news": [
+        {
+          "headline": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is \u201cTurning Into Live Customers\u201d",
+          "url": "https://finnhub.io/api/news?id=76edf873ffb7673c3032fb9026e2b57e87b4ca5b1432430b3f1a700352975453"
+        },
+        {
+          "headline": "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
+          "url": "https://finnhub.io/api/news?id=ab9233963f6bbd0b98893b93cdb89c069079c43306154a077960f1c1e929e26f"
+        }
+      ]
+    },
+    {
+      "symbol": "SNDK",
+      "pct": 12.12,
+      "price": 100.99,
+      "news": [
+        {
+          "headline": "BC-Most Active Stocks",
+          "url": "https://finnhub.io/api/news?id=42c316e06eab03f72522a3d4afec2013c7bcd020dcf3b05f263567e2a6ea4e68"
+        },
+        {
+          "headline": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+          "url": "https://finnhub.io/api/news?id=bb5ae9af5c1568f502e500315bcadbf78f33c9ebdf7bbbaead538aa905b9a330"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": 6.98,
+      "price": 13.64,
+      "news": [
+        {
+          "headline": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
+          "url": "https://finnhub.io/api/news?id=6d5d6a5dfd5b0e331ab12ef58096f74e4f800ddca71c30fe6ff22f560e75d1d8"
+        },
+        {
+          "headline": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
+          "url": "https://finnhub.io/api/news?id=16b7395bbbfcb61fee9f69c05ec4fce1aa7757b181cdb6a1206268f2e9f5d162"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": 6.7,
+      "price": 257.14,
+      "news": [
+        {
+          "headline": "Robotics Stocks\u2019 Sharp Rebound Faces Earnings Test From Teradyne, Rockwell and Omnicell",
+          "url": "https://finnhub.io/api/news?id=52ea230345b40d8bd0890e1fd4e7748c655f22d8be4666a186a22c9e3e8d16be"
+        },
+        {
+          "headline": "These 5 S&P 500 Stocks Have a History of December Gains",
+          "url": "https://finnhub.io/api/news?id=63284c186c87b5eec422e391c0449d00b69f8853ecfc902b9c7549f06669bf25"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "pct": 6.54,
+      "price": 766.57,
+      "news": [
+        {
+          "headline": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+          "url": "https://finnhub.io/api/news?id=bb5ae9af5c1568f502e500315bcadbf78f33c9ebdf7bbbaead538aa905b9a330"
+        },
+        {
+          "headline": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+          "url": "https://finnhub.io/api/news?id=40fd8708cc560fa465c28950cef246d7af94caaffae46245fb09f4c6daecd748"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": 6.53,
+      "price": 487.62,
+      "news": [
+        {
+          "headline": "Meta\u2019s Google Chip Deals Could Be Bad News for Nvidia Stock",
+          "url": "https://finnhub.io/api/news?id=e476b632c0a37ed5a7a83dc5f2566d5f6f998408118e39ef4d8d9d0c41495b35"
+        },
+        {
+          "headline": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
+          "url": "https://finnhub.io/api/news?id=5d074dab13796ce856e281898de30442bffde4263c81daf61cce75a9664b831b"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -1.5,
+      "price": 345.7
+    },
+    "MSFT": {
+      "pct": -1.41,
+      "price": 469.82
+    },
+    "GOOG": {
+      "pct": -0.06,
+      "price": 288.33
+    },
+    "NFLX": {
+      "pct": -1.71,
+      "price": 59.17
+    },
+    "TSLA": {
+      "pct": 0.45,
+      "price": 426.5
+    },
+    "NVDA": {
+      "pct": -0.48,
+      "price": 150.99
+    },
+    "AMD": {
+      "pct": 6.53,
+      "price": 487.62
+    },
+    "AVGO": {
+      "pct": 1.08,
+      "price": 344.02
+    },
+    "MU": {
+      "pct": 6.54,
+      "price": 766.57
+    },
+    "INTC": {
+      "pct": 4.41,
+      "price": 63.17
+    },
+    "MRVL": {
+      "pct": 5.59,
+      "price": 162.53
+    },
+    "ARM": {
+      "pct": 3.12,
+      "price": 179.24
+    },
+    "QCOM": {
+      "pct": 0.41,
+      "price": 167.28
+    },
+    "ALAB": {
+      "pct": 5.57,
+      "price": 219.1
+    },
+    "LITE": {
+      "pct": 6.33,
+      "price": 624.52
+    },
+    "TER": {
+      "pct": 6.7,
+      "price": 257.14
+    },
+    "SNDK": {
+      "pct": 12.12,
+      "price": 100.99
+    },
+    "DRAM": {
+      "pct": 6.24,
+      "price": 44.58
+    },
+    "NOK": {
+      "pct": 4.01,
+      "price": 8.3
+    },
+    "PLTR": {
+      "pct": 0.17,
+      "price": 184.16
+    },
+    "ANET": {
+      "pct": 2.43,
+      "price": 203.72
+    },
+    "NBIS": {
+      "pct": 13.71,
+      "price": 116.35
+    },
+    "SNOW": {
+      "pct": -4.3,
+      "price": 285.89
+    },
+    "FIG": {
+      "pct": 0.11,
+      "price": 17.87
+    },
+    "UMAC": {
+      "pct": 6.98,
+      "price": 13.64
+    },
+    "RVI": {
+      "pct": -0.45,
+      "price": 19.9
+    },
+    "ROBO": {
+      "pct": 1.8,
+      "price": 71.11
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.426
+}

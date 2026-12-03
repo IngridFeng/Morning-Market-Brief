@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02T13:11:13+00:00",
+  "generated_at": "2026-12-03T17:23:57+00:00",
   "tone": {
-    "SPY": 0.84,
-    "QQQ": 1.8
+    "SPY": 0.1,
+    "QQQ": 1.09
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,197 +10,206 @@
   },
   "movers_ranked": [
     {
-      "symbol": "UMAC",
-      "pct": 10.02,
-      "price": 10.98,
+      "symbol": "NBIS",
+      "pct": 13.71,
+      "price": 116.35,
       "news": [
         {
-          "headline": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
-          "url": "https://finnhub.io/api/news?id=16b7395bbbfcb61fee9f69c05ec4fce1aa7757b181cdb6a1206268f2e9f5d162"
+          "headline": "Nebius Soars 10% on Snowflake Expansion: Enterprise Pipeline Is \u201cTurning Into Live Customers\u201d",
+          "url": "https://finnhub.io/api/news?id=76edf873ffb7673c3032fb9026e2b57e87b4ca5b1432430b3f1a700352975453"
         },
         {
-          "headline": "Red Cat Had a Nasty November, but It\u2019s Up 10% Today. Is $2.50 the \u2018Permanent Floor\u2019 for RCAT Stock?",
-          "url": "https://finnhub.io/api/news?id=f7b6b4dbf21f4a1c4c13763e21aa72fd4f294f056e1eb7d970b8848153b481f3"
+          "headline": "CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains",
+          "url": "https://finnhub.io/api/news?id=ab9233963f6bbd0b98893b93cdb89c069079c43306154a077960f1c1e929e26f"
         }
       ]
     },
     {
-      "symbol": "NBIS",
-      "pct": 8.72,
-      "price": 103.64,
+      "symbol": "SNDK",
+      "pct": 12.12,
+      "price": 100.99,
       "news": [
         {
-          "headline": "Stock Market News for Dec 2, 2026",
-          "url": "https://finnhub.io/api/news?id=7d924a385be31c3a22cd4680a31fbe89489fae790dde32e2c8fa4ba4637d5291"
+          "headline": "BC-Most Active Stocks",
+          "url": "https://finnhub.io/api/news?id=42c316e06eab03f72522a3d4afec2013c7bcd020dcf3b05f263567e2a6ea4e68"
         },
         {
-          "headline": "Nvidia\u2019s CFO Says It Has to \u201cBe Selective\u201d With Neoclouds. That\u2019s Bad News for CoreWeave",
-          "url": "https://finnhub.io/api/news?id=02813ebaa7be22a8e4a788454f70b4e69a8ad346c723b8efda37d444638e642c"
+          "headline": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+          "url": "https://finnhub.io/api/news?id=bb5ae9af5c1568f502e500315bcadbf78f33c9ebdf7bbbaead538aa905b9a330"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": 6.98,
+      "price": 13.64,
+      "news": [
+        {
+          "headline": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
+          "url": "https://finnhub.io/api/news?id=6d5d6a5dfd5b0e331ab12ef58096f74e4f800ddca71c30fe6ff22f560e75d1d8"
+        },
+        {
+          "headline": "UMAC Stock Rises Overnight: Unusual Machines CEO Buys 100,000 Shares Ahead Of Investor Day",
+          "url": "https://finnhub.io/api/news?id=16b7395bbbfcb61fee9f69c05ec4fce1aa7757b181cdb6a1206268f2e9f5d162"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": 6.7,
+      "price": 257.14,
+      "news": [
+        {
+          "headline": "Robotics Stocks\u2019 Sharp Rebound Faces Earnings Test From Teradyne, Rockwell and Omnicell",
+          "url": "https://finnhub.io/api/news?id=52ea230345b40d8bd0890e1fd4e7748c655f22d8be4666a186a22c9e3e8d16be"
+        },
+        {
+          "headline": "These 5 S&P 500 Stocks Have a History of December Gains",
+          "url": "https://finnhub.io/api/news?id=63284c186c87b5eec422e391c0449d00b69f8853ecfc902b9c7549f06669bf25"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "pct": 6.54,
+      "price": 766.57,
+      "news": [
+        {
+          "headline": "Sandisk Soars 9% as Goldman Sachs Favors It Over Newly Upgraded Micron",
+          "url": "https://finnhub.io/api/news?id=bb5ae9af5c1568f502e500315bcadbf78f33c9ebdf7bbbaead538aa905b9a330"
+        },
+        {
+          "headline": "Sandisk Sells Only NAND. Micron Leans on HBM. So Why Do the Two Stocks Trade in Lockstep?",
+          "url": "https://finnhub.io/api/news?id=40fd8708cc560fa465c28950cef246d7af94caaffae46245fb09f4c6daecd748"
         }
       ]
     },
     {
       "symbol": "AMD",
-      "pct": 8.4,
-      "price": 463.7,
+      "pct": 6.53,
+      "price": 487.62,
       "news": [
         {
-          "headline": "AMD makes a major move in its battle with Nvidia",
-          "url": "https://finnhub.io/api/news?id=4721aa04ea1d632f744fdd073256c3d1673d228d5134407ee180579dbfe2c4a1"
+          "headline": "Meta\u2019s Google Chip Deals Could Be Bad News for Nvidia Stock",
+          "url": "https://finnhub.io/api/news?id=e476b632c0a37ed5a7a83dc5f2566d5f6f998408118e39ef4d8d9d0c41495b35"
         },
         {
-          "headline": "Stock Futures Turn Mixed As AI Stocks Retreat \u2014 MU, MRVL, NVDA, AMD In Focus",
-          "url": "https://finnhub.io/api/news?id=ec446f414f0c9ce40911a7b93bd4d7dff48afa989f75e5b5e9ec1391cd4561fd"
+          "headline": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
+          "url": "https://finnhub.io/api/news?id=5d074dab13796ce856e281898de30442bffde4263c81daf61cce75a9664b831b"
         }
       ]
-    },
-    {
-      "symbol": "ANET",
-      "pct": 7.46,
-      "price": 195.71,
-      "news": [
-        {
-          "headline": "Arista Networks Reaffirms $18.5 Billion Outlook as AI Fabric Revenue Set to Double",
-          "url": "https://finnhub.io/api/news?id=914e1ecf45ff5e99ed08cdb9eb7a173c97ad99ce81e07cc58f1a5adf67ed232e"
-        },
-        {
-          "headline": "Scotiabank Just Upgraded Meta and Raised Its Target to $750. Here\u2019s What Changed",
-          "url": "https://finnhub.io/api/news?id=baf124e940d2de83ffa7d9686c0785d58c6f6a1da7e5ab25e7a10d6dbc2be6ae"
-        }
-      ]
-    },
-    {
-      "symbol": "PLTR",
-      "pct": 7.22,
-      "price": 180.55,
-      "news": [
-        {
-          "headline": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
-          "url": "https://finnhub.io/api/news?id=5b54b468e4b992a02db73d1aa373d52e65aeed0a4f7c013e68a6b9e3556157b4"
-        },
-        {
-          "headline": "Palantir Unveils Major \u00a31.34M Apprenticeship Pledge to Expand the Health and Social Care Workforce Across England",
-          "url": "https://finnhub.io/api/news?id=0a7ab50bb4466ea12d3b6a7a70bb126749a8b10ebd3da15e0ed681e54bc1a0d4"
-        }
-      ]
-    },
-    {
-      "symbol": "RVI",
-      "pct": 6.5,
-      "price": 20.48,
-      "news": []
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -0.79,
-      "price": 351.19
+      "pct": -1.5,
+      "price": 345.7
     },
     "MSFT": {
-      "pct": -2.41,
-      "price": 475.46
+      "pct": -1.41,
+      "price": 469.82
     },
     "GOOG": {
-      "pct": 1.65,
-      "price": 296.6
+      "pct": -0.06,
+      "price": 288.33
     },
     "NFLX": {
-      "pct": -0.91,
-      "price": 61.02
+      "pct": -1.71,
+      "price": 59.17
     },
     "TSLA": {
-      "pct": 2.59,
-      "price": 424.46
+      "pct": 0.45,
+      "price": 426.5
     },
     "NVDA": {
-      "pct": 2.7,
-      "price": 156.67
+      "pct": -0.48,
+      "price": 150.99
     },
     "AMD": {
-      "pct": 8.4,
-      "price": 463.7
+      "pct": 6.53,
+      "price": 487.62
     },
     "AVGO": {
-      "pct": 5.41,
-      "price": 341.86
+      "pct": 1.08,
+      "price": 344.02
     },
     "MU": {
-      "pct": 5.96,
-      "price": 731.58
+      "pct": 6.54,
+      "price": 766.57
     },
     "INTC": {
-      "pct": 5.64,
-      "price": 62.54
+      "pct": 4.41,
+      "price": 63.17
     },
     "MRVL": {
-      "pct": 6.03,
-      "price": 153.67
+      "pct": 5.59,
+      "price": 162.53
     },
     "ARM": {
-      "pct": 4.76,
-      "price": 179.48
+      "pct": 3.12,
+      "price": 179.24
     },
     "QCOM": {
-      "pct": -0.04,
-      "price": 170.67
+      "pct": 0.41,
+      "price": 167.28
     },
     "ALAB": {
-      "pct": 3.23,
-      "price": 226.33
+      "pct": 5.57,
+      "price": 219.1
     },
     "LITE": {
-      "pct": 5.38,
-      "price": 580.35
+      "pct": 6.33,
+      "price": 624.52
     },
     "TER": {
-      "pct": 5.1,
-      "price": 248.67
+      "pct": 6.7,
+      "price": 257.14
     },
     "SNDK": {
-      "pct": 4.5,
-      "price": 93.87
+      "pct": 12.12,
+      "price": 100.99
     },
     "DRAM": {
-      "pct": 4.76,
-      "price": 42.88
+      "pct": 6.24,
+      "price": 44.58
     },
     "NOK": {
-      "pct": 2.91,
-      "price": 8.14
+      "pct": 4.01,
+      "price": 8.3
     },
     "PLTR": {
-      "pct": 7.22,
-      "price": 180.55
+      "pct": 0.17,
+      "price": 184.16
     },
     "ANET": {
-      "pct": 7.46,
-      "price": 195.71
+      "pct": 2.43,
+      "price": 203.72
     },
     "NBIS": {
-      "pct": 8.72,
-      "price": 103.64
+      "pct": 13.71,
+      "price": 116.35
     },
     "SNOW": {
-      "pct": 2.92,
-      "price": 299.72
+      "pct": -4.3,
+      "price": 285.89
     },
     "FIG": {
-      "pct": 2.28,
-      "price": 17.46
+      "pct": 0.11,
+      "price": 17.87
     },
     "UMAC": {
-      "pct": 10.02,
-      "price": 10.98
+      "pct": 6.98,
+      "price": 13.64
     },
     "RVI": {
-      "pct": 6.5,
-      "price": 20.48
+      "pct": -0.45,
+      "price": 19.9
     },
     "ROBO": {
-      "pct": 1.99,
-      "price": 70.22
+      "pct": 1.8,
+      "price": 71.11
     }
   },
   "no_data": [],
-  "usd_cad": 1.4257
+  "usd_cad": 1.426
 }
