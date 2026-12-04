@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-04T22:40:11+00:00",
+  "tone": {
+    "SPY": -1.5,
+    "QQQ": -2.64
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "UMAC",
+      "pct": -16.52,
+      "price": 11.57,
+      "news": [
+        {
+          "headline": "Ondas Gains 5% as It Unveils Palantir-Backed AI Battle Planning Platform; Red Cat Climbs 7%, Unusual Machines Rises 6%",
+          "url": "https://finnhub.io/api/news?id=8e1f0e1838df112485ac7e1094ff57872642d62b3e36cd1280c5e56e7397dfe3"
+        },
+        {
+          "headline": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
+          "url": "https://finnhub.io/api/news?id=6d5d6a5dfd5b0e331ab12ef58096f74e4f800ddca71c30fe6ff22f560e75d1d8"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -11.49,
+      "price": 101.65,
+      "news": [
+        {
+          "headline": "Sector Update: Tech Stocks Fall Late Afternoon",
+          "url": "https://finnhub.io/api/news?id=58c14754a44d6196361e3471d24bab82be8e1cb6da4e3e541e07a74360c0de15"
+        },
+        {
+          "headline": "IREN Just Plunged 10% as OpenAI\u2019s Revenue Report Hits AI Cloud Stocks. Here\u2019s What It Means for a 66-Year-Old With $100,000 in IREN",
+          "url": "https://finnhub.io/api/news?id=8162ebea19a56472d7b4a5b52fce8e16882a155963b145b53ce570d0dfbaadbc"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "pct": -10.15,
+      "price": 161.39,
+      "news": [
+        {
+          "headline": "Why Arm Holdings Stock Was Falling Today",
+          "url": "https://finnhub.io/api/news?id=d1884151ef3c6c335654900fabf6ee5519acadde717ce5d530a8e81de5681334"
+        },
+        {
+          "headline": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers",
+          "url": "https://finnhub.io/api/news?id=2fe921631b6d2cb3eb7330da57188351728b540b1cec6ad2e34724913b04899e"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": -8.01,
+      "price": 451.14,
+      "news": [
+        {
+          "headline": "Why Arm Holdings Stock Was Falling Today",
+          "url": "https://finnhub.io/api/news?id=d1884151ef3c6c335654900fabf6ee5519acadde717ce5d530a8e81de5681334"
+        },
+        {
+          "headline": "This Is the Year's Top Stock -- and It's Not Even Close",
+          "url": "https://finnhub.io/api/news?id=7eb5cf2db13fb880b4d08db8efccf24cde6e84650320ffca18f6b02210fd2f68"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "pct": -7.82,
+      "price": 317.18,
+      "news": [
+        {
+          "headline": "Wall Street Braces for Wild Swing in Broadcom Stock",
+          "url": "https://finnhub.io/api/news?id=b5a39a320ae4bfa26cf5946d94f2c7af42ff98091d0b0619d15c321ed84494ba"
+        },
+        {
+          "headline": "Broadcom Stocks Drop 6.31% Five Days Before Earnings as OpenAI Doubts Spread",
+          "url": "https://finnhub.io/api/news?id=3828e1dd4a2aac72b4a04ee426756c5cddaa3140044de6b4bed30131b5e88c55"
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "pct": -7.81,
+      "price": 138.81,
+      "news": [
+        {
+          "headline": "Hugging Face CEO: AI's power concentration is 'quite scary'",
+          "url": "https://finnhub.io/api/news?id=91544b0e3cce58a27eb9b8572fa6a63cfcdb3f091d7443989269ea85f50d987c"
+        },
+        {
+          "headline": "Alphabet's SpaceX Stake Is Down About $6 Billion Since Sept. 30. Here's What It's Worth Now.",
+          "url": "https://finnhub.io/api/news?id=3060fb3597c6e5dc054ea9b902e530a93ae50d74d3361a142f1a7f1159f84dac"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.28,
+      "price": 345.87
+    },
+    "MSFT": {
+      "pct": -3.66,
+      "price": 450
+    },
+    "GOOG": {
+      "pct": -2.08,
+      "price": 281.75
+    },
+    "NFLX": {
+      "pct": -3.01,
+      "price": 57.98
+    },
+    "TSLA": {
+      "pct": -3.32,
+      "price": 410.65
+    },
+    "NVDA": {
+      "pct": -7.81,
+      "price": 138.81
+    },
+    "AMD": {
+      "pct": -8.01,
+      "price": 451.14
+    },
+    "AVGO": {
+      "pct": -7.82,
+      "price": 317.18
+    },
+    "MU": {
+      "pct": -4.47,
+      "price": 727.08
+    },
+    "INTC": {
+      "pct": -7.22,
+      "price": 58.51
+    },
+    "MRVL": {
+      "pct": -5.91,
+      "price": 151.91
+    },
+    "ARM": {
+      "pct": -10.15,
+      "price": 161.39
+    },
+    "QCOM": {
+      "pct": -4.18,
+      "price": 161.97
+    },
+    "ALAB": {
+      "pct": -7.39,
+      "price": 201.43
+    },
+    "LITE": {
+      "pct": -5.68,
+      "price": 577.87
+    },
+    "TER": {
+      "pct": -7.58,
+      "price": 235.6
+    },
+    "SNDK": {
+      "pct": 1.33,
+      "price": 102.46
+    },
+    "DRAM": {
+      "pct": -5.25,
+      "price": 42.23
+    },
+    "NOK": {
+      "pct": -3.88,
+      "price": 7.92
+    },
+    "PLTR": {
+      "pct": -2.12,
+      "price": 177.92
+    },
+    "ANET": {
+      "pct": -2.54,
+      "price": 196.05
+    },
+    "NBIS": {
+      "pct": -11.49,
+      "price": 101.65
+    },
+    "SNOW": {
+      "pct": 3.38,
+      "price": 293.19
+    },
+    "FIG": {
+      "pct": -0.9,
+      "price": 17.7
+    },
+    "UMAC": {
+      "pct": -16.52,
+      "price": 11.57
+    },
+    "RVI": {
+      "pct": -5.57,
+      "price": 18.32
+    },
+    "ROBO": {
+      "pct": -2.33,
+      "price": 69.27
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4269
+}
