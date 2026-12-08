@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-08T04:31:34+00:00",
+  "tone": {
+    "SPY": -0.95,
+    "QQQ": -1.57
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "SNDK",
+      "pct": -11.35,
+      "price": 90.83,
+      "news": [
+        {
+          "headline": "SanDisk (SNDK) Lost its Steam. Here\u2019s What to Expect in The Next Few Months",
+          "url": "https://finnhub.io/api/news?id=237b71be682273f8e53c17f89cf17fce4fc79ee859d31e9dea9d87ec049afcf7"
+        },
+        {
+          "headline": "Western Digital (WDC) Faces A Valuation Test On Bernstein's Memory Price Warning",
+          "url": "https://finnhub.io/api/news?id=723773394194fe3c820bc898b04f389ca1e34b5553112d822dee8caca02cf327"
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "pct": -10.36,
+      "price": 368.12,
+      "news": [
+        {
+          "headline": "Tesla (TSLA) Shares Just Hit a Speed Bump. Here\u2019s What Went Wrong",
+          "url": "https://finnhub.io/api/news?id=71e2b31a4c5efee4fcead073037fa9c3fd58d27ec55c6883c0fdafcf490d8231"
+        },
+        {
+          "headline": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+          "url": "https://finnhub.io/api/news?id=90ea77bc75683787f79b8c3adc22ca26ca6c762ab1e30c6d0359593509403b58"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": -8.04,
+      "price": 10.64,
+      "news": []
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -7.81,
+      "price": 93.71,
+      "news": [
+        {
+          "headline": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+          "url": "https://finnhub.io/api/news?id=d4dea4e1d27a8d1e0feccaa4b140ad27c038c80e8b6a8a3441c3c0de087cc84c"
+        },
+        {
+          "headline": "Oracle Stock Is Down 55% in a Year, Pushing Its Dividend Yield to 2%",
+          "url": "https://finnhub.io/api/news?id=15120eaf011af9778187d56a85acae96f19a2ae32ac608697474bbc70430cf4d"
+        }
+      ]
+    },
+    {
+      "symbol": "ALAB",
+      "pct": -7.36,
+      "price": 186.61,
+      "news": [
+        {
+          "headline": "Star Tech Investor Gavin Baker\u2019s Top 5 Stock Picks",
+          "url": "https://finnhub.io/api/news?id=d3642cc485ed8db8b63a487e95a60a4b6815b06a6c2e2421968b4a45339311dc"
+        },
+        {
+          "headline": "AWS Says It Now Brings Data Center Space Online in About 12 Months, Down From 30. Good News for Amazon",
+          "url": "https://finnhub.io/api/news?id=2e2c4db619d5cb2b3e29983db97e284c0cc2d7f58e1fdbba80e04a5458929c42"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "pct": -6.73,
+      "price": 678.12,
+      "news": [
+        {
+          "headline": "Micron's big run hits a surprising speed bump",
+          "url": "https://finnhub.io/api/news?id=96f0790a71a0af41707738e7328b80612b6ff388c0df92ba5adacd320adda88b"
+        },
+        {
+          "headline": "SanDisk (SNDK) Lost its Steam. Here\u2019s What to Expect in The Next Few Months",
+          "url": "https://finnhub.io/api/news?id=237b71be682273f8e53c17f89cf17fce4fc79ee859d31e9dea9d87ec049afcf7"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": 1.04,
+      "price": 349.46
+    },
+    "MSFT": {
+      "pct": 1.9,
+      "price": 458.57
+    },
+    "GOOG": {
+      "pct": 0.79,
+      "price": 283.98
+    },
+    "NFLX": {
+      "pct": 1.72,
+      "price": 58.98
+    },
+    "TSLA": {
+      "pct": -10.36,
+      "price": 368.12
+    },
+    "NVDA": {
+      "pct": -5.72,
+      "price": 130.87
+    },
+    "AMD": {
+      "pct": -4.98,
+      "price": 428.69
+    },
+    "AVGO": {
+      "pct": -2.19,
+      "price": 310.22
+    },
+    "MU": {
+      "pct": -6.73,
+      "price": 678.12
+    },
+    "INTC": {
+      "pct": -4.91,
+      "price": 55.64
+    },
+    "MRVL": {
+      "pct": -3.42,
+      "price": 146.71
+    },
+    "ARM": {
+      "pct": -4.67,
+      "price": 153.85
+    },
+    "QCOM": {
+      "pct": -3.73,
+      "price": 155.93
+    },
+    "ALAB": {
+      "pct": -7.36,
+      "price": 186.61
+    },
+    "LITE": {
+      "pct": -4.43,
+      "price": 552.29
+    },
+    "TER": {
+      "pct": -5.85,
+      "price": 221.81
+    },
+    "SNDK": {
+      "pct": -11.35,
+      "price": 90.83
+    },
+    "DRAM": {
+      "pct": -6.32,
+      "price": 39.56
+    },
+    "NOK": {
+      "pct": -2.15,
+      "price": 7.75
+    },
+    "PLTR": {
+      "pct": -0.2,
+      "price": 177.56
+    },
+    "ANET": {
+      "pct": -2.47,
+      "price": 191.2
+    },
+    "NBIS": {
+      "pct": -7.81,
+      "price": 93.71
+    },
+    "SNOW": {
+      "pct": -3.64,
+      "price": 282.53
+    },
+    "FIG": {
+      "pct": -2.54,
+      "price": 17.25
+    },
+    "UMAC": {
+      "pct": -8.04,
+      "price": 10.64
+    },
+    "RVI": {
+      "pct": -3.22,
+      "price": 17.73
+    },
+    "ROBO": {
+      "pct": -2.71,
+      "price": 67.39
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4217
+}
