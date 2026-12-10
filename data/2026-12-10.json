@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-10T05:51:20+00:00",
+  "tone": {
+    "SPY": 0.05,
+    "QQQ": 0.61
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "MU",
+      "pct": 11.11,
+      "price": 739.08,
+      "news": [
+        {
+          "headline": "Dow Jones Futures Fall; Nvidia Files 10-Q, Broadcom Earnings Strong After Stocks Erase Fed Losses",
+          "url": "https://finnhub.io/api/news?id=82be345fd6f7ebb3d41352983ddd38481f6ff453251d938a75f6b6ebc99a090e"
+        },
+        {
+          "headline": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
+          "url": "https://finnhub.io/api/news?id=9c1a4c9eb8e5acede95d9efabc361dc4cf5f292bbee177a5cf003ef4f40926bb"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": 8.19,
+      "price": 100.11,
+      "news": [
+        {
+          "headline": "Nebius Soars 6% on Canaccord\u2019s $190 Target: Analyst Says AI Demand Is \u201cReal And Still Compounding\u201d",
+          "url": "https://finnhub.io/api/news?id=09cae00e8c07c0534d84230af0b336af762ed23c2d66223af232e1ecbeca93b6"
+        },
+        {
+          "headline": "Musk Sees GPU Rents \u201cIncrease Significantly.\u201d IREN Rented Microsoft Its Biggest Block at $9.7 Million per MW",
+          "url": "https://finnhub.io/api/news?id=64d8cb78d0b2c56961f2b0d773065ef53c99962ec59f1fd619f6abe6cd647fa1"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": 6.72,
+      "price": 11.28,
+      "news": [
+        {
+          "headline": "Unusual Machines: Doubling Manufacturing Capacity, Unlocking Multibagger Potential",
+          "url": "https://finnhub.io/api/news?id=4d68c66ffd9c5011983df0805903cf2f5bbcc2470531a06200c4bc0a87e6c367"
+        }
+      ]
+    },
+    {
+      "symbol": "ALAB",
+      "pct": 6.06,
+      "price": 192.18,
+      "news": [
+        {
+          "headline": "Astera Labs, Inc. (ALAB) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+          "url": "https://finnhub.io/api/news?id=22dcbef5d169d9988c2695ff59c14a3ee8b5e333eeaf0764176e08f56d82d0e1"
+        },
+        {
+          "headline": "Nebius Soars 6% on Canaccord\u2019s $190 Target: Analyst Says AI Demand Is \u201cReal And Still Compounding\u201d",
+          "url": "https://finnhub.io/api/news?id=09cae00e8c07c0534d84230af0b336af762ed23c2d66223af232e1ecbeca93b6"
+        }
+      ]
+    },
+    {
+      "symbol": "DRAM",
+      "pct": 5.68,
+      "price": 42.08,
+      "news": [
+        {
+          "headline": "Which memory stocks have the strongest technical and fundamental setup for 2027?",
+          "url": "https://finnhub.io/api/news?id=9b08b777037b7853c59447ca84aca6a73eb27dc45db7ec68b653e578185f9ef7"
+        },
+        {
+          "headline": "Roundhill Investments Launches Quantum Computing ETF (QC)",
+          "url": "https://finnhub.io/api/news?id=5763aedc2de868f1f7d6c367a8c7998b8213f413f9551bc4cd464bf1feedb6e4"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "pct": 5.03,
+      "price": 161.14,
+      "news": [
+        {
+          "headline": "Arm vs. Western Digital: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=28d1799706c5cdf2166252a075c5bfbf8ac0479f7721f8fffb3d17adf6e9bf41"
+        },
+        {
+          "headline": "Broadcom: Gigantic Growth, Crazy Valuation",
+          "url": "https://finnhub.io/api/news?id=a6ecec159521d3a60fd1b658f347c08cf0379f8a91d5da09746570c61067497b"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.5,
+      "price": 352.27
+    },
+    "MSFT": {
+      "pct": -3.98,
+      "price": 457.89
+    },
+    "GOOG": {
+      "pct": -0.52,
+      "price": 278.59
+    },
+    "NFLX": {
+      "pct": 0.81,
+      "price": 59.94
+    },
+    "TSLA": {
+      "pct": -4.3,
+      "price": 349.02
+    },
+    "NVDA": {
+      "pct": 2.28,
+      "price": 132.82
+    },
+    "AMD": {
+      "pct": 4.51,
+      "price": 437.85
+    },
+    "AVGO": {
+      "pct": 1.39,
+      "price": 316.37
+    },
+    "MU": {
+      "pct": 11.11,
+      "price": 739.08
+    },
+    "INTC": {
+      "pct": 3.97,
+      "price": 57.55
+    },
+    "MRVL": {
+      "pct": 4.83,
+      "price": 153.88
+    },
+    "ARM": {
+      "pct": 5.03,
+      "price": 161.14
+    },
+    "QCOM": {
+      "pct": 2.73,
+      "price": 160.97
+    },
+    "ALAB": {
+      "pct": 6.06,
+      "price": 192.18
+    },
+    "LITE": {
+      "pct": 4.56,
+      "price": 582.62
+    },
+    "TER": {
+      "pct": 3.26,
+      "price": 228.66
+    },
+    "SNDK": {
+      "pct": 4.26,
+      "price": 93.42
+    },
+    "DRAM": {
+      "pct": 5.68,
+      "price": 42.08
+    },
+    "NOK": {
+      "pct": 1.91,
+      "price": 7.99
+    },
+    "PLTR": {
+      "pct": 2.16,
+      "price": 188.41
+    },
+    "ANET": {
+      "pct": 0.71,
+      "price": 195
+    },
+    "NBIS": {
+      "pct": 8.19,
+      "price": 100.11
+    },
+    "SNOW": {
+      "pct": -2.02,
+      "price": 292.24
+    },
+    "FIG": {
+      "pct": -3.18,
+      "price": 17.06
+    },
+    "UMAC": {
+      "pct": 6.72,
+      "price": 11.28
+    },
+    "RVI": {
+      "pct": 0,
+      "price": 17.5
+    },
+    "ROBO": {
+      "pct": 0.76,
+      "price": 68.62
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4238
+}
