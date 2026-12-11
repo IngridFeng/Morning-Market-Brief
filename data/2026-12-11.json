@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-11T07:43:17+00:00",
+  "tone": {
+    "SPY": -2.93,
+    "QQQ": -3.23
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "NBIS",
+      "pct": -9.87,
+      "price": 90.23,
+      "news": [
+        {
+          "headline": "Applied Digital (APLD) is Taking Another Hit. Here\u2019s What Happened",
+          "url": "https://finnhub.io/api/news?id=bdea63be98e58cbbea8d7abd550c0fb9b65fe16de0798f9e2c7dafd2ba19f48e"
+        },
+        {
+          "headline": "Jim Cramer: Neoclouds Are \u201cthe Most Endangered\u201d in AI. CoreWeave and Nebius Have Nowhere to Hide",
+          "url": "https://finnhub.io/api/news?id=c8afd3061d837f194f668f08c95cd714984553a60a8f4eafc11f7685822220b1"
+        }
+      ]
+    },
+    {
+      "symbol": "FIG",
+      "pct": -8.85,
+      "price": 15.55,
+      "news": [
+        {
+          "headline": "Figma vs. Snowflake: Which Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=c4c65362defb40ebc23c903ffba9db184dc2469ab730d45bfdb60901bc686e8b"
+        },
+        {
+          "headline": "What Will Decide Figma Stock Over The Next Six Months?",
+          "url": "https://finnhub.io/api/news?id=d511deb69059c8e25130ff16b7ddfc43e19157b01f58ec264595a8d64b2e170c"
+        }
+      ]
+    },
+    {
+      "symbol": "SNDK",
+      "pct": -8.55,
+      "price": 85.43,
+      "news": [
+        {
+          "headline": "SNDK Stock Extends Slide Overnight: SanDisk\u2019s Consumer Demand Outlook Turns Cautious, CEO Says Growth Has \u2018Turned Around\u2019",
+          "url": "https://finnhub.io/api/news?id=b06a3f6b8bc965a78e6856cabcf9dcadb1ef16a912a607ddbfeb769b4bb6bb71"
+        },
+        {
+          "headline": "Opinion: Seagate Is 54% Below Its High. 17x Fiscal 2028 Earnings Would Take It Back to $1,094",
+          "url": "https://finnhub.io/api/news?id=af03ed604761521c3acd65873307c3edf5ae81b441c14e9b216bea30288a598f"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": -7.53,
+      "price": 211.44,
+      "news": []
+    },
+    {
+      "symbol": "INTC",
+      "pct": -7.42,
+      "price": 53.28,
+      "news": [
+        {
+          "headline": "Is Intel (INTC) Expensive On Its AI Data Collaboration News?",
+          "url": "https://finnhub.io/api/news?id=d5a7e810999d3490b00c2e72372374d990693208767070452a80929244c78a36"
+        },
+        {
+          "headline": "Intel Has Not Yet Turned The Corner",
+          "url": "https://finnhub.io/api/news?id=de9b8fb5a013214840f773bf31e1848d148a48c03a30f236fc79e9285708c22a"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": -6.94,
+      "price": 407.45,
+      "news": [
+        {
+          "headline": "Schneider Electric (ENXTPA:SU) Deepens AI Infrastructure Push With Two Global Partnerships",
+          "url": "https://finnhub.io/api/news?id=03f81d2b592df8fa308e5244c8df6fdc86f674560a97116fb6fa996705e26c69"
+        },
+        {
+          "headline": "AMD Lost 17% in a Week on AI Spending Fears. Citi Still Sees $720",
+          "url": "https://finnhub.io/api/news?id=0767bd6c83526cf030d55c8dbf579634ecac87a9c274501143396175f193a57f"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -3.08,
+      "price": 341.43
+    },
+    "MSFT": {
+      "pct": -3.56,
+      "price": 441.6
+    },
+    "GOOG": {
+      "pct": -3.68,
+      "price": 268.34
+    },
+    "NFLX": {
+      "pct": 0.08,
+      "price": 59.99
+    },
+    "TSLA": {
+      "pct": -0.33,
+      "price": 347.87
+    },
+    "NVDA": {
+      "pct": -5.46,
+      "price": 125.57
+    },
+    "AMD": {
+      "pct": -6.94,
+      "price": 407.45
+    },
+    "AVGO": {
+      "pct": 1.99,
+      "price": 322.66
+    },
+    "MU": {
+      "pct": -3.97,
+      "price": 709.77
+    },
+    "INTC": {
+      "pct": -7.42,
+      "price": 53.28
+    },
+    "MRVL": {
+      "pct": -5.66,
+      "price": 145.17
+    },
+    "ARM": {
+      "pct": -5.6,
+      "price": 152.12
+    },
+    "QCOM": {
+      "pct": -5.6,
+      "price": 151.96
+    },
+    "ALAB": {
+      "pct": -6.6,
+      "price": 179.5
+    },
+    "LITE": {
+      "pct": -5.15,
+      "price": 552.6
+    },
+    "TER": {
+      "pct": -7.53,
+      "price": 211.44
+    },
+    "SNDK": {
+      "pct": -8.55,
+      "price": 85.43
+    },
+    "DRAM": {
+      "pct": -5.85,
+      "price": 39.62
+    },
+    "NOK": {
+      "pct": -5.63,
+      "price": 7.54
+    },
+    "PLTR": {
+      "pct": -4.0,
+      "price": 180.87
+    },
+    "ANET": {
+      "pct": -3.55,
+      "price": 188.07
+    },
+    "NBIS": {
+      "pct": -9.87,
+      "price": 90.23
+    },
+    "SNOW": {
+      "pct": -4.4,
+      "price": 279.39
+    },
+    "FIG": {
+      "pct": -8.85,
+      "price": 15.55
+    },
+    "UMAC": {
+      "pct": -1.51,
+      "price": 11.11
+    },
+    "RVI": {
+      "pct": -1.71,
+      "price": 17.2
+    },
+    "ROBO": {
+      "pct": -3.76,
+      "price": 66.04
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4307
+}
