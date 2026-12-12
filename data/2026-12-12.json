@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-12T07:46:45+00:00",
+  "tone": {
+    "SPY": 0.25,
+    "QQQ": 1.26
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "AVGO",
+      "pct": 8.72,
+      "price": 350.8,
+      "news": [
+        {
+          "headline": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
+          "url": "https://finnhub.io/api/news?id=6eb4f5b2c80c78d6d10fa8ceab88f6f75fe373efcfb28aed5e5ca005960c4123"
+        },
+        {
+          "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+          "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": 6.78,
+      "price": 225.77,
+      "news": [
+        {
+          "headline": "Best Growth Stocks to Buy for December 11th",
+          "url": "https://finnhub.io/api/news?id=6c97f15c3a3a45342a933ffe4d6be6dc71626a2d611016c67701e7eca2c0ef29"
+        },
+        {
+          "headline": "Can Teradyne (TER) Justify Its Price With Future Cash Flow?",
+          "url": "https://finnhub.io/api/news?id=ee161c06cf6ff12f4a965f247fbf4c8988dc342fc03c11f38792dcfefb3c9afb"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "pct": 6.62,
+      "price": 756.75,
+      "news": [
+        {
+          "headline": "Investing.com\u2019s stocks to watch in the week ahead: December 14\u201318, 2026",
+          "url": "https://finnhub.io/api/news?id=28ce63096ae720c73e519cb2a9862d5ac93cb2e8ee04b0c76c047cb9f545b1b8"
+        },
+        {
+          "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+          "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -6.58,
+      "price": 84.29,
+      "news": [
+        {
+          "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+          "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b"
+        },
+        {
+          "headline": "As Cloudflare Teams Up With Nebius, Here\u2019s How You Should Play NET Stock Now",
+          "url": "https://finnhub.io/api/news?id=c30f6f56174dffae2b7eed0c711b3833cd486cbfe49d41b1da91ce911c890a0d"
+        }
+      ]
+    },
+    {
+      "symbol": "SNOW",
+      "pct": -5.15,
+      "price": 265,
+      "news": [
+        {
+          "headline": "Snowflake named TD Cowen\u2019s top software pick for 2027 as AI demand drives growth",
+          "url": "https://finnhub.io/api/news?id=fe42d599175e68fa4df4ff6e7799f02bfd4664ab47d9b299a1c0eab02253e351"
+        },
+        {
+          "headline": "This Overlooked AI Data Stock Could Have a Much Bigger Future Than Investors Expect",
+          "url": "https://finnhub.io/api/news?id=7215f699a1689697116856b238c063bb1c6f6c40f571bd3de2190fd83d5cddc8"
+        }
+      ]
+    },
+    {
+      "symbol": "ALAB",
+      "pct": 4.22,
+      "price": 187.07,
+      "news": [
+        {
+          "headline": "Chip Earnings Estimates Are \u201cJust Too High for 2027,\u201d per a Closing Bell Guest. Nvidia and AMD Have More Downside",
+          "url": "https://finnhub.io/api/news?id=d608a28e73adba279fa92fa2e9e5ea863533ceb9d110894ae69cdbcd72306f97"
+        },
+        {
+          "headline": "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating",
+          "url": "https://finnhub.io/api/news?id=178d9acf4150451d16f170ae7de585c96fcf09c80f33f3472b387651bcbfaca4"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.81,
+      "price": 338.65
+    },
+    "MSFT": {
+      "pct": -0.38,
+      "price": 439.91
+    },
+    "GOOG": {
+      "pct": -1.32,
+      "price": 264.8
+    },
+    "NFLX": {
+      "pct": 3.17,
+      "price": 61.89
+    },
+    "TSLA": {
+      "pct": 0.37,
+      "price": 349.17
+    },
+    "NVDA": {
+      "pct": 1.56,
+      "price": 127.53
+    },
+    "AMD": {
+      "pct": 3.15,
+      "price": 420.28
+    },
+    "AVGO": {
+      "pct": 8.72,
+      "price": 350.8
+    },
+    "MU": {
+      "pct": 6.62,
+      "price": 756.75
+    },
+    "INTC": {
+      "pct": 2.57,
+      "price": 54.65
+    },
+    "MRVL": {
+      "pct": 2.54,
+      "price": 148.86
+    },
+    "ARM": {
+      "pct": 3.18,
+      "price": 156.95
+    },
+    "QCOM": {
+      "pct": 2.43,
+      "price": 155.65
+    },
+    "ALAB": {
+      "pct": 4.22,
+      "price": 187.07
+    },
+    "LITE": {
+      "pct": 4.01,
+      "price": 574.78
+    },
+    "TER": {
+      "pct": 6.78,
+      "price": 225.77
+    },
+    "SNDK": {
+      "pct": 0.19,
+      "price": 85.59
+    },
+    "DRAM": {
+      "pct": 1.84,
+      "price": 40.35
+    },
+    "NOK": {
+      "pct": -0.93,
+      "price": 7.47
+    },
+    "PLTR": {
+      "pct": -0.57,
+      "price": 179.83
+    },
+    "ANET": {
+      "pct": 0.79,
+      "price": 189.56
+    },
+    "NBIS": {
+      "pct": -6.58,
+      "price": 84.29
+    },
+    "SNOW": {
+      "pct": -5.15,
+      "price": 265
+    },
+    "FIG": {
+      "pct": 0.19,
+      "price": 15.58
+    },
+    "UMAC": {
+      "pct": -3.96,
+      "price": 10.67
+    },
+    "RVI": {
+      "pct": -2.33,
+      "price": 16.8
+    },
+    "ROBO": {
+      "pct": 0.86,
+      "price": 66.61
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4348
+}
