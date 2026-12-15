@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T07:46:45+00:00",
+  "generated_at": "2026-12-15T12:07:15+00:00",
   "tone": {
-    "SPY": 0.25,
-    "QQQ": 1.26
+    "SPY": -1.11,
+    "QQQ": -1.37
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,206 +10,206 @@
   },
   "movers_ranked": [
     {
-      "symbol": "AVGO",
-      "pct": 8.72,
-      "price": 350.8,
+      "symbol": "INTC",
+      "pct": -5.11,
+      "price": 51.86,
       "news": [
         {
-          "headline": "Broadcom (AVGO) Shares Soar. Investors Cheer Over 3 Reasons",
-          "url": "https://finnhub.io/api/news?id=6eb4f5b2c80c78d6d10fa8ceab88f6f75fe373efcfb28aed5e5ca005960c4123"
+          "headline": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
+          "url": "https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0"
         },
         {
-          "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
-          "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651"
-        }
-      ]
-    },
-    {
-      "symbol": "TER",
-      "pct": 6.78,
-      "price": 225.77,
-      "news": [
-        {
-          "headline": "Best Growth Stocks to Buy for December 11th",
-          "url": "https://finnhub.io/api/news?id=6c97f15c3a3a45342a933ffe4d6be6dc71626a2d611016c67701e7eca2c0ef29"
-        },
-        {
-          "headline": "Can Teradyne (TER) Justify Its Price With Future Cash Flow?",
-          "url": "https://finnhub.io/api/news?id=ee161c06cf6ff12f4a965f247fbf4c8988dc342fc03c11f38792dcfefb3c9afb"
-        }
-      ]
-    },
-    {
-      "symbol": "MU",
-      "pct": 6.62,
-      "price": 756.75,
-      "news": [
-        {
-          "headline": "Investing.com\u2019s stocks to watch in the week ahead: December 14\u201318, 2026",
-          "url": "https://finnhub.io/api/news?id=28ce63096ae720c73e519cb2a9862d5ac93cb2e8ee04b0c76c047cb9f545b1b8"
-        },
-        {
-          "headline": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
-          "url": "https://finnhub.io/api/news?id=4ddec43570825f3f6a471ffd7ce2011915c14693e66b3763b5cab965eed48651"
-        }
-      ]
-    },
-    {
-      "symbol": "NBIS",
-      "pct": -6.58,
-      "price": 84.29,
-      "news": [
-        {
-          "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-          "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b"
-        },
-        {
-          "headline": "As Cloudflare Teams Up With Nebius, Here\u2019s How You Should Play NET Stock Now",
-          "url": "https://finnhub.io/api/news?id=c30f6f56174dffae2b7eed0c711b3833cd486cbfe49d41b1da91ce911c890a0d"
+          "headline": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
+          "url": "https://finnhub.io/api/news?id=d3772afe840ba4ff5bdb1bf7d6f2f8d0a1cdf545d6025cb1cbf18c2dd6347034"
         }
       ]
     },
     {
       "symbol": "SNOW",
-      "pct": -5.15,
-      "price": 265,
+      "pct": 4.94,
+      "price": 278.1,
       "news": [
         {
-          "headline": "Snowflake named TD Cowen\u2019s top software pick for 2027 as AI demand drives growth",
-          "url": "https://finnhub.io/api/news?id=fe42d599175e68fa4df4ff6e7799f02bfd4664ab47d9b299a1c0eab02253e351"
+          "headline": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
+          "url": "https://finnhub.io/api/news?id=4c70f81c728e3fe2b602f96399b2793e8e131f0b5a5a89dec69ea14f0025ac99"
         },
         {
-          "headline": "This Overlooked AI Data Stock Could Have a Much Bigger Future Than Investors Expect",
-          "url": "https://finnhub.io/api/news?id=7215f699a1689697116856b238c063bb1c6f6c40f571bd3de2190fd83d5cddc8"
+          "headline": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
+          "url": "https://finnhub.io/api/news?id=275db31886b5d2c29558002d0e8bbbd10f01d65dea8b4fdcfdf26af7421e2808"
         }
       ]
     },
     {
-      "symbol": "ALAB",
-      "pct": 4.22,
-      "price": 187.07,
+      "symbol": "UMAC",
+      "pct": -4.87,
+      "price": 10.15,
       "news": [
         {
-          "headline": "Chip Earnings Estimates Are \u201cJust Too High for 2027,\u201d per a Closing Bell Guest. Nvidia and AMD Have More Downside",
-          "url": "https://finnhub.io/api/news?id=d608a28e73adba279fa92fa2e9e5ea863533ceb9d110894ae69cdbcd72306f97"
+          "headline": "3 Wireless Stocks Likely to Thrive Against Industry Challenges",
+          "url": "https://finnhub.io/api/news?id=f6d9058a325c40fd0431b88b3cef176e13d3d6774850257de6d4afc24cf7aad8"
         },
         {
-          "headline": "Rambus Stock Has a New Growth Catalyst Wall Street May Be Underestimating",
-          "url": "https://finnhub.io/api/news?id=178d9acf4150451d16f170ae7de585c96fcf09c80f33f3472b387651bcbfaca4"
+          "headline": "Unusual Machines\u2019 CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory",
+          "url": "https://finnhub.io/api/news?id=182ccb3f4dcb536955be2b693ef6242e327bb96e7028ab4d868de7ed2d34fac8"
+        }
+      ]
+    },
+    {
+      "symbol": "QCOM",
+      "pct": -4.69,
+      "price": 148.35,
+      "news": [
+        {
+          "headline": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
+          "url": "https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79"
+        },
+        {
+          "headline": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
+          "url": "https://finnhub.io/api/news?id=91b780e210ea50178edb520446fae29f399a49b496f445df198a3a1ea4ca4b9f"
+        }
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "pct": -4.01,
+      "price": 59.41,
+      "news": [
+        {
+          "headline": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014  \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019",
+          "url": "https://finnhub.io/api/news?id=5405a76f369132b86451cae71133047202364e1e97732319c63df86d4ab70168"
+        },
+        {
+          "headline": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
+          "url": "https://finnhub.io/api/news?id=dd0e7e3d12f21e42baecce2ad2d10bcd37008f3a3e7822bf36d470bf15bcf8b3"
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "pct": 3.84,
+      "price": 362.57,
+      "news": [
+        {
+          "headline": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
+          "url": "https://finnhub.io/api/news?id=d98f99a48d355a26ecc22b8310e2231ff29cadae4c5312b4d73289206c75ab49"
+        },
+        {
+          "headline": "Elon Musk loves Reality View, but the feature he promised is late",
+          "url": "https://finnhub.io/api/news?id=38ad47eced23cff71ae88c6773420b4de657bcb3f429e92c79492addc72a524e"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -0.81,
-      "price": 338.65
+      "pct": -1.77,
+      "price": 332.67
     },
     "MSFT": {
-      "pct": -0.38,
-      "price": 439.91
+      "pct": -2.66,
+      "price": 428.19
     },
     "GOOG": {
-      "pct": -1.32,
-      "price": 264.8
+      "pct": -0.66,
+      "price": 263.04
     },
     "NFLX": {
-      "pct": 3.17,
-      "price": 61.89
+      "pct": -4.01,
+      "price": 59.41
     },
     "TSLA": {
-      "pct": 0.37,
-      "price": 349.17
+      "pct": 3.84,
+      "price": 362.57
     },
     "NVDA": {
-      "pct": 1.56,
-      "price": 127.53
+      "pct": -3.07,
+      "price": 123.62
     },
     "AMD": {
-      "pct": 3.15,
-      "price": 420.28
+      "pct": -2.8,
+      "price": 408.5
     },
     "AVGO": {
-      "pct": 8.72,
-      "price": 350.8
+      "pct": -0.76,
+      "price": 348.12
     },
     "MU": {
-      "pct": 6.62,
-      "price": 756.75
+      "pct": -2.26,
+      "price": 739.65
     },
     "INTC": {
-      "pct": 2.57,
-      "price": 54.65
+      "pct": -5.11,
+      "price": 51.86
     },
     "MRVL": {
-      "pct": 2.54,
-      "price": 148.86
+      "pct": -0.91,
+      "price": 147.51
     },
     "ARM": {
-      "pct": 3.18,
-      "price": 156.95
+      "pct": -3.22,
+      "price": 151.9
     },
     "QCOM": {
-      "pct": 2.43,
-      "price": 155.65
+      "pct": -4.69,
+      "price": 148.35
     },
     "ALAB": {
-      "pct": 4.22,
-      "price": 187.07
+      "pct": -1.46,
+      "price": 184.34
     },
     "LITE": {
-      "pct": 4.01,
-      "price": 574.78
+      "pct": 0.05,
+      "price": 575.05
     },
     "TER": {
-      "pct": 6.78,
-      "price": 225.77
+      "pct": -2.54,
+      "price": 220.03
     },
     "SNDK": {
-      "pct": 0.19,
-      "price": 85.59
+      "pct": 0.71,
+      "price": 86.2
     },
     "DRAM": {
-      "pct": 1.84,
-      "price": 40.35
+      "pct": -2.38,
+      "price": 39.39
     },
     "NOK": {
-      "pct": -0.93,
-      "price": 7.47
+      "pct": 0.27,
+      "price": 7.49
     },
     "PLTR": {
-      "pct": -0.57,
-      "price": 179.83
+      "pct": -2.19,
+      "price": 175.89
     },
     "ANET": {
-      "pct": 0.79,
-      "price": 189.56
+      "pct": -0.17,
+      "price": 189.23
     },
     "NBIS": {
-      "pct": -6.58,
-      "price": 84.29
+      "pct": 0.13,
+      "price": 84.4
     },
     "SNOW": {
-      "pct": -5.15,
-      "price": 265
+      "pct": 4.94,
+      "price": 278.1
     },
     "FIG": {
-      "pct": 0.19,
-      "price": 15.58
+      "pct": -3.47,
+      "price": 15.04
     },
     "UMAC": {
-      "pct": -3.96,
-      "price": 10.67
+      "pct": -4.87,
+      "price": 10.15
     },
     "RVI": {
-      "pct": -2.33,
-      "price": 16.8
+      "pct": -2.38,
+      "price": 16.4
     },
     "ROBO": {
-      "pct": 0.86,
-      "price": 66.61
+      "pct": -1.01,
+      "price": 65.94
     }
   },
   "no_data": [],
-  "usd_cad": 1.4348
+  "usd_cad": 1.442
 }
