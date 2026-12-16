@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T12:07:15+00:00",
+  "generated_at": "2026-12-16T07:25:50+00:00",
   "tone": {
-    "SPY": -1.11,
-    "QQQ": -1.37
+    "SPY": -1.27,
+    "QQQ": -0.83
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,206 +10,206 @@
   },
   "movers_ranked": [
     {
-      "symbol": "INTC",
-      "pct": -5.11,
-      "price": 51.86,
+      "symbol": "SNDK",
+      "pct": -4.58,
+      "price": 82.25,
       "news": [
         {
-          "headline": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-          "url": "https://finnhub.io/api/news?id=6ad3164dba846c9f21a0a30f50a8a2ccbe3c59108bfb5e3f54e6c46bb76a4fb0"
+          "headline": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+          "url": "https://finnhub.io/api/news?id=a16e3724598c1958b553f27f653cffd258ab2bda9f029ad16a6d32ebd8813f23"
         },
         {
-          "headline": "NBIS, CRWV, SNDK, INTC Tumble Over 50% In Q4 \u2014 Retail Traders Say AI Pullback Is A Buying Opportunity",
-          "url": "https://finnhub.io/api/news?id=d3772afe840ba4ff5bdb1bf7d6f2f8d0a1cdf545d6025cb1cbf18c2dd6347034"
-        }
-      ]
-    },
-    {
-      "symbol": "SNOW",
-      "pct": 4.94,
-      "price": 278.1,
-      "news": [
-        {
-          "headline": "Snowflake (SNOW) Is One of AI\u2019s Clearest Software Winners",
-          "url": "https://finnhub.io/api/news?id=4c70f81c728e3fe2b602f96399b2793e8e131f0b5a5a89dec69ea14f0025ac99"
-        },
-        {
-          "headline": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
-          "url": "https://finnhub.io/api/news?id=275db31886b5d2c29558002d0e8bbbd10f01d65dea8b4fdcfdf26af7421e2808"
+          "headline": "3 AI Data Center Stocks Retail Investors Are Watching Right Now",
+          "url": "https://finnhub.io/api/news?id=a87192a175b80279ab74898b7b70ae8ab9a029e9a765c7b3b03684315accf3e9"
         }
       ]
     },
     {
       "symbol": "UMAC",
-      "pct": -4.87,
-      "price": 10.15,
+      "pct": -4.33,
+      "price": 9.71,
       "news": [
         {
-          "headline": "3 Wireless Stocks Likely to Thrive Against Industry Challenges",
-          "url": "https://finnhub.io/api/news?id=f6d9058a325c40fd0431b88b3cef176e13d3d6774850257de6d4afc24cf7aad8"
+          "headline": "Zacks Industry Outlook Highlights Ubiquiti, Motorola Solutions and Unusual Machines",
+          "url": "https://finnhub.io/api/news?id=d47396513d50639bd9fc746f25de0560880278ebe77bee55834331c518b3a4be"
         },
         {
-          "headline": "Unusual Machines\u2019 CEO Bought Nearly $1 Million Worth of Shares as the Company Builds Inventory",
-          "url": "https://finnhub.io/api/news?id=182ccb3f4dcb536955be2b693ef6242e327bb96e7028ab4d868de7ed2d34fac8"
+          "headline": "3 Drone Technology Stocks to Watch as Industry Momentum Builds",
+          "url": "https://finnhub.io/api/news?id=54b2f08272020579bf0c025816e957b1d48b3ac7db5debde1e49aea7dfcadbfe"
         }
       ]
     },
     {
-      "symbol": "QCOM",
-      "pct": -4.69,
-      "price": 148.35,
+      "symbol": "NVDA",
+      "pct": -3.56,
+      "price": 119.22,
       "news": [
         {
-          "headline": "Oracle, Nvidia, Anthropic, Bristol Myers, Boeing, Meta, DJT, and More Stocks That Explain Today\u2019s Market",
-          "url": "https://finnhub.io/api/news?id=a66cb5ddb746ff727b1302d025023d30b62b50348861530cc560d2cb74687a79"
+          "headline": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+          "url": "https://finnhub.io/api/news?id=00a3e18d3def7ca4745578c916a77a7adc7c3fc863872161a4cb7c91116dc0b3"
         },
         {
-          "headline": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
-          "url": "https://finnhub.io/api/news?id=91b780e210ea50178edb520446fae29f399a49b496f445df198a3a1ea4ca4b9f"
+          "headline": "Bank of America aggressively revamps Nvidia stock target for 2027",
+          "url": "https://finnhub.io/api/news?id=dcf145e96f3193921f619e197281a1c43169c449d1ad36d753c894db3461c221"
         }
       ]
     },
     {
-      "symbol": "NFLX",
-      "pct": -4.01,
-      "price": 59.41,
+      "symbol": "ARM",
+      "pct": 2.99,
+      "price": 156.44,
       "news": [
         {
-          "headline": "Evercore Picks AMZN, META, NFLX Stocks As Favorites Going Into 2027 \u2014  \u2018It\u2019s The Most Attractive Setup I\u2019ve Seen Since 2023\u2019",
-          "url": "https://finnhub.io/api/news?id=5405a76f369132b86451cae71133047202364e1e97732319c63df86d4ab70168"
+          "headline": "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News",
+          "url": "https://finnhub.io/api/news?id=6977ef098644260bdbd4841314f8e2fbc61fceb2ac36ffb9bc772249f39a6043"
         },
         {
-          "headline": "NFLX Vs DIS Vs CMCSA: Which Streaming Service Is Poised To Win In 2026?",
-          "url": "https://finnhub.io/api/news?id=dd0e7e3d12f21e42baecce2ad2d10bcd37008f3a3e7822bf36d470bf15bcf8b3"
+          "headline": "Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
+          "url": "https://finnhub.io/api/news?id=f8aa7112485ed048675092fe4773531af26416d9b7cf51f04cf40642f968b783"
         }
       ]
     },
     {
-      "symbol": "TSLA",
-      "pct": 3.84,
-      "price": 362.57,
+      "symbol": "FIG",
+      "pct": -2.93,
+      "price": 14.6,
       "news": [
         {
-          "headline": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
-          "url": "https://finnhub.io/api/news?id=d98f99a48d355a26ecc22b8310e2231ff29cadae4c5312b4d73289206c75ab49"
+          "headline": "Piper Sandler cuts Figma rating as growth comparisons toughen",
+          "url": "https://finnhub.io/api/news?id=5dfa89ef8240b7e16b1ca3b8c8eb86509360fd5357965816e0e4150cba3c0dd7"
         },
         {
-          "headline": "Elon Musk loves Reality View, but the feature he promised is late",
-          "url": "https://finnhub.io/api/news?id=38ad47eced23cff71ae88c6773420b4de657bcb3f429e92c79492addc72a524e"
+          "headline": "Piper Sandler Downgrades Figma to Neutral, Lowers Price Target to $20",
+          "url": "https://finnhub.io/api/news?id=0170dc276f05d935e0aab1817301d6d754562252f00969331bcbb4498f840773"
+        }
+      ]
+    },
+    {
+      "symbol": "DRAM",
+      "pct": -2.26,
+      "price": 38.5,
+      "news": [
+        {
+          "headline": "Stranded GPUs, Unfunded Buildouts: Oracle Shows AI's Scariest Risks Fading",
+          "url": "https://finnhub.io/api/news?id=b03a96bcb4f7c7622a7df8c29036cabce767a47ef13faab6a12a238d74be15b9"
+        },
+        {
+          "headline": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
+          "url": "https://finnhub.io/api/news?id=337845410b6e0a35799ab1258081a75851a8cc6eebd1943907f2032c84a648b3"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -1.77,
-      "price": 332.67
+      "pct": -1.5,
+      "price": 327.68
     },
     "MSFT": {
-      "pct": -2.66,
-      "price": 428.19
+      "pct": -1.38,
+      "price": 422.28
     },
     "GOOG": {
-      "pct": -0.66,
-      "price": 263.04
+      "pct": -1.57,
+      "price": 258.92
     },
     "NFLX": {
-      "pct": -4.01,
-      "price": 59.41
+      "pct": -1.41,
+      "price": 58.57
     },
     "TSLA": {
-      "pct": 3.84,
-      "price": 362.57
+      "pct": 1.0,
+      "price": 366.18
     },
     "NVDA": {
-      "pct": -3.07,
-      "price": 123.62
+      "pct": -3.56,
+      "price": 119.22
     },
     "AMD": {
-      "pct": -2.8,
-      "price": 408.5
+      "pct": 1.78,
+      "price": 415.79
     },
     "AVGO": {
-      "pct": -0.76,
-      "price": 348.12
+      "pct": 0.53,
+      "price": 349.95
     },
     "MU": {
-      "pct": -2.26,
-      "price": 739.65
+      "pct": 0.49,
+      "price": 743.26
     },
     "INTC": {
-      "pct": -5.11,
-      "price": 51.86
+      "pct": -1.04,
+      "price": 51.32
     },
     "MRVL": {
-      "pct": -0.91,
-      "price": 147.51
+      "pct": 1.12,
+      "price": 149.16
     },
     "ARM": {
-      "pct": -3.22,
-      "price": 151.9
+      "pct": 2.99,
+      "price": 156.44
     },
     "QCOM": {
-      "pct": -4.69,
-      "price": 148.35
+      "pct": -1.6,
+      "price": 145.98
     },
     "ALAB": {
-      "pct": -1.46,
-      "price": 184.34
+      "pct": 1.88,
+      "price": 187.8
     },
     "LITE": {
-      "pct": 0.05,
-      "price": 575.05
+      "pct": 1.78,
+      "price": 585.28
     },
     "TER": {
-      "pct": -2.54,
-      "price": 220.03
+      "pct": -0.96,
+      "price": 217.92
     },
     "SNDK": {
-      "pct": 0.71,
-      "price": 86.2
+      "pct": -4.58,
+      "price": 82.25
     },
     "DRAM": {
-      "pct": -2.38,
-      "price": 39.39
+      "pct": -2.26,
+      "price": 38.5
     },
     "NOK": {
-      "pct": 0.27,
-      "price": 7.49
+      "pct": -0.53,
+      "price": 7.45
     },
     "PLTR": {
-      "pct": -2.19,
-      "price": 175.89
+      "pct": 1.18,
+      "price": 177.96
     },
     "ANET": {
-      "pct": -0.17,
-      "price": 189.23
+      "pct": 0.66,
+      "price": 190.48
     },
     "NBIS": {
-      "pct": 0.13,
-      "price": 84.4
+      "pct": 1.39,
+      "price": 85.57
     },
     "SNOW": {
-      "pct": 4.94,
-      "price": 278.1
+      "pct": 1.38,
+      "price": 281.93
     },
     "FIG": {
-      "pct": -3.47,
-      "price": 15.04
+      "pct": -2.93,
+      "price": 14.6
     },
     "UMAC": {
-      "pct": -4.87,
-      "price": 10.15
+      "pct": -4.33,
+      "price": 9.71
     },
     "RVI": {
-      "pct": -2.38,
+      "pct": 0,
       "price": 16.4
     },
     "ROBO": {
-      "pct": -1.01,
-      "price": 65.94
+      "pct": -0.42,
+      "price": 65.66
     }
   },
   "no_data": [],
-  "usd_cad": 1.442
+  "usd_cad": 1.4432
 }
