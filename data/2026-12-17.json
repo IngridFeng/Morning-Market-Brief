@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-17T19:52:05+00:00",
+  "tone": {
+    "SPY": 3.05,
+    "QQQ": 4.06
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "ALAB",
+      "pct": 13.83,
+      "price": 236.1,
+      "news": [
+        {
+          "headline": "Wolfspeed Soars 36% on $600 Million Micron Deal: \u201cA Defining Step\u201d",
+          "url": "https://finnhub.io/api/news?id=c0e779a59e55ec97332598665f6e647d013d1719fb6d4e4efe1f289fd4fffa4a"
+        },
+        {
+          "headline": "Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks",
+          "url": "https://finnhub.io/api/news?id=ab71ea06ca7df2b4c6c77586c9ddbbe43d008dec2792cf1969dba195bb72185a"
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "pct": 11.83,
+      "price": 137.87,
+      "news": [
+        {
+          "headline": "Attorney General Blanche unaware of immediate Alice Huang charges",
+          "url": "https://finnhub.io/api/news?id=638e3f897521f8f52c72f4b227b9deffc85bef7eebdf5dba09f3a3e1183d82cd"
+        },
+        {
+          "headline": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "url": "https://finnhub.io/api/news?id=21d1d8a3d28fede14d4ec3b46c800372bae24c84b170e93287fff8bc4bdc99db"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "pct": 11.03,
+      "price": 189.62,
+      "news": [
+        {
+          "headline": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
+          "url": "https://finnhub.io/api/news?id=22485704956b888b8fabd86dfcce9f2fd26470ca16e56142f6cc5c13d2e327eb"
+        },
+        {
+          "headline": "Wolfspeed Soars 36% on $600 Million Micron Deal: \u201cA Defining Step\u201d",
+          "url": "https://finnhub.io/api/news?id=c0e779a59e55ec97332598665f6e647d013d1719fb6d4e4efe1f289fd4fffa4a"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": 10.36,
+      "price": 501.54,
+      "news": [
+        {
+          "headline": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
+          "url": "https://finnhub.io/api/news?id=f9d3bb8904298b6c07a64a8694c07f4992a1ecdca6f75fbe75e22ecea1421e0d"
+        },
+        {
+          "headline": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+          "url": "https://finnhub.io/api/news?id=aee6cd503f2a2440852f99773bdf55ca671cac5522f499d969c2b53613f451a1"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": 9.61,
+      "price": 102.38,
+      "news": [
+        {
+          "headline": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
+          "url": "https://finnhub.io/api/news?id=35d2ea2cfd8e922e398d539251a7846a338b5bbddc508150ff401a6176c6fcfd"
+        },
+        {
+          "headline": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic\u2019s $17 Billion Nvidia Chip Hunt",
+          "url": "https://finnhub.io/api/news?id=27d6fffb03fe92da1638434b0d106ef9b096446ddf4570872598ee0c8174580b"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "pct": 9.48,
+      "price": 174.23,
+      "news": [
+        {
+          "headline": "Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside",
+          "url": "https://finnhub.io/api/news?id=a65472c28d420c62e06790178672596fc7e964bc1009ce3ded72ca3418e2ce4a"
+        },
+        {
+          "headline": "Why Nvidia Is Among Today's Top Gainers",
+          "url": "https://finnhub.io/api/news?id=671ed6dad8694b1ca56497e15b5754df6262c17b98231e38fb458dffc1542650"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": 0.81,
+      "price": 329.2
+    },
+    "MSFT": {
+      "pct": 4.13,
+      "price": 439.71
+    },
+    "GOOG": {
+      "pct": 5.29,
+      "price": 275.83
+    },
+    "NFLX": {
+      "pct": 1.58,
+      "price": 60.54
+    },
+    "TSLA": {
+      "pct": 2.97,
+      "price": 374.34
+    },
+    "NVDA": {
+      "pct": 11.83,
+      "price": 137.87
+    },
+    "AMD": {
+      "pct": 10.36,
+      "price": 501.54
+    },
+    "AVGO": {
+      "pct": 6.75,
+      "price": 385.01
+    },
+    "MU": {
+      "pct": 4.62,
+      "price": 838.82
+    },
+    "INTC": {
+      "pct": 7.98,
+      "price": 57.93
+    },
+    "MRVL": {
+      "pct": 9.48,
+      "price": 174.23
+    },
+    "ARM": {
+      "pct": 11.03,
+      "price": 189.62
+    },
+    "QCOM": {
+      "pct": 5.51,
+      "price": 165.88
+    },
+    "ALAB": {
+      "pct": 13.83,
+      "price": 236.1
+    },
+    "LITE": {
+      "pct": 9.43,
+      "price": 689.92
+    },
+    "TER": {
+      "pct": 6.65,
+      "price": 253.5
+    },
+    "SNDK": {
+      "pct": 4.84,
+      "price": 96.46
+    },
+    "DRAM": {
+      "pct": 5.6,
+      "price": 43.72
+    },
+    "NOK": {
+      "pct": 5.85,
+      "price": 8.14
+    },
+    "PLTR": {
+      "pct": 6.38,
+      "price": 194.63
+    },
+    "ANET": {
+      "pct": 6.71,
+      "price": 217.81
+    },
+    "NBIS": {
+      "pct": 9.61,
+      "price": 102.38
+    },
+    "SNOW": {
+      "pct": 2.81,
+      "price": 288.74
+    },
+    "FIG": {
+      "pct": 1.01,
+      "price": 15.05
+    },
+    "UMAC": {
+      "pct": 8.91,
+      "price": 10.51
+    },
+    "RVI": {
+      "pct": 5,
+      "price": 17.85
+    },
+    "ROBO": {
+      "pct": 4.3,
+      "price": 70.6
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4438
+}

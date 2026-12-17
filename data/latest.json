@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T22:43:04+00:00",
+  "generated_at": "2026-12-17T19:52:05+00:00",
   "tone": {
-    "SPY": 1.1,
-    "QQQ": 1.98
+    "SPY": 3.05,
+    "QQQ": 4.06
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,206 +10,206 @@
   },
   "movers_ranked": [
     {
-      "symbol": "SNDK",
-      "pct": 11.87,
-      "price": 92.01,
-      "news": [
-        {
-          "headline": "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-          "url": "https://finnhub.io/api/news?id=4b77542442d78a689a3a96e5246141890e74fdecb0a66ffcd2a6dd10d29c96e5"
-        },
-        {
-          "headline": "Could Sandisk \u201cGo to Like a Negative PE Ratio?\u201d Josh Brown Asks. Its Contract Penalties Say Not Soon",
-          "url": "https://finnhub.io/api/news?id=eb6ec8f006400ec27c76fa68fe2afae5ba2ab39fa95cfdc6e3d7310aa7557ac6"
-        }
-      ]
-    },
-    {
       "symbol": "ALAB",
-      "pct": 10.44,
-      "price": 207.41,
+      "pct": 13.83,
+      "price": 236.1,
       "news": [
         {
-          "headline": "10% Upside for Astera Labs? Piper Sandler Thinks So, and Here\u2019s How",
-          "url": "https://finnhub.io/api/news?id=0a382cc04b4d6830d2046c5ed53a9b9cb0c41bfbefc2b66e16228d3c7c20e04f"
+          "headline": "Wolfspeed Soars 36% on $600 Million Micron Deal: \u201cA Defining Step\u201d",
+          "url": "https://finnhub.io/api/news?id=c0e779a59e55ec97332598665f6e647d013d1719fb6d4e4efe1f289fd4fffa4a"
         },
         {
-          "headline": "Credo Soars 8% as Jabil Sees AI Revenue of $27.6 Billion, \u201cUp an Impressive 92%\u201d",
-          "url": "https://finnhub.io/api/news?id=a6ab95ace17f8f019ad438ac62596e05b979f0dd129de6cf3abc4b3f76c2d822"
+          "headline": "Oklo Soars 6% on Expanded Lightbridge Fuel Pact as AI Rally Lifts Nuclear Stocks",
+          "url": "https://finnhub.io/api/news?id=ab71ea06ca7df2b4c6c77586c9ddbbe43d008dec2792cf1969dba195bb72185a"
         }
       ]
     },
     {
-      "symbol": "AMD",
-      "pct": 9.3,
-      "price": 454.45,
+      "symbol": "NVDA",
+      "pct": 11.83,
+      "price": 137.87,
       "news": [
         {
-          "headline": "Micron and SK Hynix Stocks Are \u201cAbsurdly Cheap\u201d Now. Time to Buy?",
-          "url": "https://finnhub.io/api/news?id=f4312895ae911003b28abc8f047096cbc0be4058a6c2d8a339cd7a436214afda"
+          "headline": "Attorney General Blanche unaware of immediate Alice Huang charges",
+          "url": "https://finnhub.io/api/news?id=638e3f897521f8f52c72f4b227b9deffc85bef7eebdf5dba09f3a3e1183d82cd"
         },
         {
-          "headline": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
-          "url": "https://finnhub.io/api/news?id=e17e81d15a83371250926bb9773b3ca445eed75989039374fd7715344863c906"
+          "headline": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "url": "https://finnhub.io/api/news?id=21d1d8a3d28fede14d4ec3b46c800372bae24c84b170e93287fff8bc4bdc99db"
         }
       ]
     },
     {
       "symbol": "ARM",
-      "pct": 9.17,
-      "price": 170.79,
+      "pct": 11.03,
+      "price": 189.62,
       "news": [
         {
-          "headline": "Arm Holdings (ARM) Shares Moved, What Is Behind The Attention?",
-          "url": "https://finnhub.io/api/news?id=7cd3e3dec294495404f011da8544f2e9e8f313b39be9f19c937a843de91dace8"
+          "headline": "Arm Holdings Stocks Jump 10.19% as UK Puts AI and Chips at Core of 10-Year Plan",
+          "url": "https://finnhub.io/api/news?id=22485704956b888b8fabd86dfcce9f2fd26470ca16e56142f6cc5c13d2e327eb"
         },
         {
-          "headline": "Arm Stocks Jump 8.81% as Chip Export Readout Extends Semiconductor Rally",
-          "url": "https://finnhub.io/api/news?id=cba514614320cf13d50b855723599ace1a78748819d08dbec1376f55c34fd2bd"
+          "headline": "Wolfspeed Soars 36% on $600 Million Micron Deal: \u201cA Defining Step\u201d",
+          "url": "https://finnhub.io/api/news?id=c0e779a59e55ec97332598665f6e647d013d1719fb6d4e4efe1f289fd4fffa4a"
+        }
+      ]
+    },
+    {
+      "symbol": "AMD",
+      "pct": 10.36,
+      "price": 501.54,
+      "news": [
+        {
+          "headline": "Lutnick: Nvidia and AMD can't be let 'off the hook' over chip exports",
+          "url": "https://finnhub.io/api/news?id=f9d3bb8904298b6c07a64a8694c07f4992a1ecdca6f75fbe75e22ecea1421e0d"
+        },
+        {
+          "headline": "5 Unstoppable AI and Chip Stocks with Massive Upside According to Goldman Sachs",
+          "url": "https://finnhub.io/api/news?id=aee6cd503f2a2440852f99773bdf55ca671cac5522f499d969c2b53613f451a1"
         }
       ]
     },
     {
       "symbol": "NBIS",
-      "pct": 9.15,
-      "price": 93.4,
+      "pct": 9.61,
+      "price": 102.38,
       "news": [
         {
-          "headline": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
-          "url": "https://finnhub.io/api/news?id=ea2e7b45f22896c0052501010061aee842fd95ba5df25833d3c7004818883248"
+          "headline": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
+          "url": "https://finnhub.io/api/news?id=35d2ea2cfd8e922e398d539251a7846a338b5bbddc508150ff401a6176c6fcfd"
         },
         {
-          "headline": "Nebius Plans a Massive AI Buildout\u2014Here\u2019s the 2027 Breakeven Clue",
-          "url": "https://finnhub.io/api/news?id=bff42d6102abc5a72829c1dc43ad3112da1d1601f80fde36ae4ac103fc4d387c"
+          "headline": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic\u2019s $17 Billion Nvidia Chip Hunt",
+          "url": "https://finnhub.io/api/news?id=27d6fffb03fe92da1638434b0d106ef9b096446ddf4570872598ee0c8174580b"
         }
       ]
     },
     {
-      "symbol": "TER",
-      "pct": 9.07,
-      "price": 237.69,
+      "symbol": "MRVL",
+      "pct": 9.48,
+      "price": 174.23,
       "news": [
         {
-          "headline": "Is Teradyne (TER) a Buy as Wall Street Analysts Look Optimistic?",
-          "url": "https://finnhub.io/api/news?id=445540f36a0d9d33b7b579e0debbef6497fb72f9577743894bdc6cb7bc1b04a3"
+          "headline": "Marvell Technology, Inc. (MRVL): An Unstoppable AI Stock With Massive Upside",
+          "url": "https://finnhub.io/api/news?id=a65472c28d420c62e06790178672596fc7e964bc1009ce3ded72ca3418e2ce4a"
         },
         {
-          "headline": "Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know",
-          "url": "https://finnhub.io/api/news?id=d8c6554762bef2c7793bf2db16ef4f554d2ef7a89e980340ff2e219781c6c1bb"
+          "headline": "Why Nvidia Is Among Today's Top Gainers",
+          "url": "https://finnhub.io/api/news?id=671ed6dad8694b1ca56497e15b5754df6262c17b98231e38fb458dffc1542650"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -0.34,
-      "price": 326.57
+      "pct": 0.81,
+      "price": 329.2
     },
     "MSFT": {
-      "pct": 0.0,
-      "price": 422.29
+      "pct": 4.13,
+      "price": 439.71
     },
     "GOOG": {
-      "pct": 1.17,
-      "price": 261.96
+      "pct": 5.29,
+      "price": 275.83
     },
     "NFLX": {
-      "pct": 1.76,
-      "price": 59.6
+      "pct": 1.58,
+      "price": 60.54
     },
     "TSLA": {
-      "pct": -0.72,
-      "price": 363.56
+      "pct": 2.97,
+      "price": 374.34
     },
     "NVDA": {
-      "pct": 3.41,
-      "price": 123.28
+      "pct": 11.83,
+      "price": 137.87
     },
     "AMD": {
-      "pct": 9.3,
-      "price": 454.45
+      "pct": 10.36,
+      "price": 501.54
     },
     "AVGO": {
-      "pct": 3.07,
-      "price": 360.68
+      "pct": 6.75,
+      "price": 385.01
     },
     "MU": {
-      "pct": 7.87,
-      "price": 801.79
+      "pct": 4.62,
+      "price": 838.82
     },
     "INTC": {
-      "pct": 4.54,
-      "price": 53.65
+      "pct": 7.98,
+      "price": 57.93
     },
     "MRVL": {
-      "pct": 6.7,
-      "price": 159.15
+      "pct": 9.48,
+      "price": 174.23
     },
     "ARM": {
-      "pct": 9.17,
-      "price": 170.79
+      "pct": 11.03,
+      "price": 189.62
     },
     "QCOM": {
-      "pct": 7.69,
-      "price": 157.21
+      "pct": 5.51,
+      "price": 165.88
     },
     "ALAB": {
-      "pct": 10.44,
-      "price": 207.41
+      "pct": 13.83,
+      "price": 236.1
     },
     "LITE": {
-      "pct": 7.72,
-      "price": 630.44
+      "pct": 9.43,
+      "price": 689.92
     },
     "TER": {
-      "pct": 9.07,
-      "price": 237.69
+      "pct": 6.65,
+      "price": 253.5
     },
     "SNDK": {
-      "pct": 11.87,
-      "price": 92.01
+      "pct": 4.84,
+      "price": 96.46
     },
     "DRAM": {
-      "pct": 7.53,
-      "price": 41.4
+      "pct": 5.6,
+      "price": 43.72
     },
     "NOK": {
-      "pct": 3.22,
-      "price": 7.69
+      "pct": 5.85,
+      "price": 8.14
     },
     "PLTR": {
-      "pct": 2.81,
-      "price": 182.96
+      "pct": 6.38,
+      "price": 194.63
     },
     "ANET": {
-      "pct": 7.16,
-      "price": 204.11
+      "pct": 6.71,
+      "price": 217.81
     },
     "NBIS": {
-      "pct": 9.15,
-      "price": 93.4
+      "pct": 9.61,
+      "price": 102.38
     },
     "SNOW": {
-      "pct": -0.39,
-      "price": 280.84
+      "pct": 2.81,
+      "price": 288.74
     },
     "FIG": {
-      "pct": 2.05,
-      "price": 14.9
+      "pct": 1.01,
+      "price": 15.05
     },
     "UMAC": {
-      "pct": -0.62,
-      "price": 9.65
+      "pct": 8.91,
+      "price": 10.51
     },
     "RVI": {
-      "pct": 3.66,
-      "price": 17
+      "pct": 5,
+      "price": 17.85
     },
     "ROBO": {
-      "pct": 3.09,
-      "price": 67.69
+      "pct": 4.3,
+      "price": 70.6
     }
   },
   "no_data": [],
-  "usd_cad": 1.4444
+  "usd_cad": 1.4438
 }
