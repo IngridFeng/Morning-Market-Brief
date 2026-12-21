@@ -1,0 +1,211 @@
+{
+  "generated_at": "2026-12-21T22:41:34+00:00",
+  "tone": {
+    "SPY": 0.56,
+    "QQQ": 0.01
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "ALAB",
+      "pct": -6.7,
+      "price": 224.49,
+      "news": [
+        {
+          "headline": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+          "url": "https://finnhub.io/api/news?id=fdd8fbd25046be09f2e2fa601df49f2976d74e13eb800afde0c41a1716e9b018"
+        },
+        {
+          "headline": "Astera: 3 Key Takeaways for Long-Term Investors",
+          "url": "https://finnhub.io/api/news?id=17f8ac5f0e1590471922a0fd24ff1ac2695c091538e6e9d5d8886fcf320c1fd7"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -6.4,
+      "price": 99.37,
+      "news": [
+        {
+          "headline": "Cantor Fitzgerald downgrades four AI infrastructure stocks: what to monitor",
+          "url": "https://finnhub.io/api/news?id=1fbe5c082f0b06c8050ea045bc3ae043b920546e4ab12b03aaf2788cbd529b81"
+        },
+        {
+          "headline": "Nebius Sinks 6% on Cantor Downgrade Over Capacity Delays: Analyst Calls 2027 \u201cA Stock-Picking Year\u201d",
+          "url": "https://finnhub.io/api/news?id=e323dd7ebbe1a5fa1a665cfa10e1e3f6bd97a45f4357d44ee7f6c2f8be40f8b6"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": 5.62,
+      "price": 12.22,
+      "news": [
+        {
+          "headline": "Chardan Capital Initiates Coverage On Unusual Machines with Buy Rating, Announces Price Target of $20",
+          "url": "https://finnhub.io/api/news?id=4d8205c173797269607ff77cc48e0c69813b3d3adfc84a684693bac51d0165d9"
+        }
+      ]
+    },
+    {
+      "symbol": "GOOG",
+      "pct": 2.61,
+      "price": 285.87,
+      "news": [
+        {
+          "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model",
+          "url": "https://finnhub.io/api/news?id=31b12f5b7132908f98ecb1c870f3d306727373014037b7329e91c3fa6c40a436"
+        },
+        {
+          "headline": "Why Berkshire is betting on Delta\u2019s premium-airline model",
+          "url": "https://finnhub.io/api/news?id=2863f6ebe3d22875258e4e6c2de10ba1e6a8c0f1a9ffe88efb16bb4044fc92cd"
+        }
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "pct": 2.5,
+      "price": 63.07,
+      "news": [
+        {
+          "headline": "Disney Stock At $129: Parks Bet, Not Marvel?",
+          "url": "https://finnhub.io/api/news?id=fac849f6270e2552ab0373dfc6fac31da492cbc8683ccd67fe4a5d3daf7cb646"
+        },
+        {
+          "headline": "What Changed In Skydance's Story?",
+          "url": "https://finnhub.io/api/news?id=44adf954bc1213c890d0e6d8475fa8b1e06a180d2b093a19f5a7e174460ac327"
+        }
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "pct": 2.23,
+      "price": 399.79,
+      "news": [
+        {
+          "headline": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
+          "url": "https://finnhub.io/api/news?id=3d871b47da9a0b136774f841cb387bcf6f7f628b888abeb3d1748e2ca9703ac8"
+        },
+        {
+          "headline": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
+          "url": "https://finnhub.io/api/news?id=179e5545f0877fdcaf59df7f1a2c579e6e0d4f78318b0397002d2c66ce47874d"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": 1.26,
+      "price": 342.01
+    },
+    "MSFT": {
+      "pct": 1.46,
+      "price": 458.76
+    },
+    "GOOG": {
+      "pct": 2.61,
+      "price": 285.87
+    },
+    "NFLX": {
+      "pct": 2.5,
+      "price": 63.07
+    },
+    "TSLA": {
+      "pct": -0.46,
+      "price": 391.54
+    },
+    "NVDA": {
+      "pct": 0.16,
+      "price": 141.44
+    },
+    "AMD": {
+      "pct": -1.54,
+      "price": 504.94
+    },
+    "AVGO": {
+      "pct": 2.23,
+      "price": 399.79
+    },
+    "MU": {
+      "pct": -0.79,
+      "price": 800
+    },
+    "INTC": {
+      "pct": 0.68,
+      "price": 59.2
+    },
+    "MRVL": {
+      "pct": -0.17,
+      "price": 174.9
+    },
+    "ARM": {
+      "pct": 1.0,
+      "price": 197.2
+    },
+    "QCOM": {
+      "pct": -2.19,
+      "price": 165.15
+    },
+    "ALAB": {
+      "pct": -6.7,
+      "price": 224.49
+    },
+    "LITE": {
+      "pct": -0.35,
+      "price": 688.78
+    },
+    "TER": {
+      "pct": -0.48,
+      "price": 244.31
+    },
+    "SNDK": {
+      "pct": -0.51,
+      "price": 91.85
+    },
+    "DRAM": {
+      "pct": 0.24,
+      "price": 42.06
+    },
+    "NOK": {
+      "pct": 0.24,
+      "price": 8.37
+    },
+    "PLTR": {
+      "pct": 1.36,
+      "price": 207.04
+    },
+    "ANET": {
+      "pct": 1.98,
+      "price": 230.67
+    },
+    "NBIS": {
+      "pct": -6.4,
+      "price": 99.37
+    },
+    "SNOW": {
+      "pct": 0.69,
+      "price": 296.92
+    },
+    "FIG": {
+      "pct": -1.7,
+      "price": 14.47
+    },
+    "UMAC": {
+      "pct": 5.62,
+      "price": 12.22
+    },
+    "RVI": {
+      "pct": -1.85,
+      "price": 18.01
+    },
+    "ROBO": {
+      "pct": 1.94,
+      "price": 72.61
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4412
+}
