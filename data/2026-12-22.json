@@ -1,0 +1,215 @@
+{
+  "generated_at": "2026-12-22T20:57:00+00:00",
+  "tone": {
+    "SPY": -0.36,
+    "QQQ": -1.27
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "TER",
+      "pct": -8.48,
+      "price": 223.6,
+      "news": [
+        {
+          "headline": "Applied Materials Stock: Are You Really Overpaying?",
+          "url": "https://finnhub.io/api/news?id=d5b76192c484e31cf7cc9b974f904699f88c2a792129252848ae012f780dbe8d"
+        },
+        {
+          "headline": "S&P 500 Premarket Movers: Gilead and Energy Stocks Rise, Chip Equipment Shares Fall",
+          "url": "https://finnhub.io/api/news?id=974b8d68eef80022ce4fdc6f1db6be73b4827ca3d231d4148dfdd1a8a24917ad"
+        }
+      ]
+    },
+    {
+      "symbol": "LITE",
+      "pct": -8.26,
+      "price": 631.92,
+      "news": [
+        {
+          "headline": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
+          "url": "https://finnhub.io/api/news?id=53c7c958a6fcfd3f3f81c3d8f25de9890a037dd5f8783bdb81f64639e62dee87"
+        },
+        {
+          "headline": "Lumentum Stock Trades 13% Below What Marvell's Offer Is Worth",
+          "url": "https://finnhub.io/api/news?id=24828c804320acc69d46f6cd6cfd55ab23e128064465c0cf6fc64de8937bfa1d"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "pct": -7.87,
+      "price": 161.13,
+      "news": [
+        {
+          "headline": "Marvell Forecasts $3.9 Billion in Quarterly Revenue as Stock Falls 8.5%",
+          "url": "https://finnhub.io/api/news?id=50df22c761ff1e7badbcad9ff1baabbe80518cd8f312edd7191161c8ae30c132"
+        },
+        {
+          "headline": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
+          "url": "https://finnhub.io/api/news?id=53c7c958a6fcfd3f3f81c3d8f25de9890a037dd5f8783bdb81f64639e62dee87"
+        }
+      ]
+    },
+    {
+      "symbol": "ALAB",
+      "pct": -7.41,
+      "price": 207.85,
+      "news": [
+        {
+          "headline": "Credo Stock's 70% Slide Masks a Bigger AI Story",
+          "url": "https://finnhub.io/api/news?id=f80618482613e43930a4dd8f564082e4ae13fe70661d609c079c633d884b0720"
+        },
+        {
+          "headline": "Coherent Sinks 13%, Astera Labs Down 7% as House Unanimously Passes Chip Export Curbs",
+          "url": "https://finnhub.io/api/news?id=e2d52f96aa4a4c2853236f70d81dea99170635d2ffd12dab97995a754bc577a2"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -6.55,
+      "price": 92.86,
+      "news": [
+        {
+          "headline": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks",
+          "url": "https://finnhub.io/api/news?id=092ab2bca94959c2066a8fd18f43ba3910aeac456ed67ab4c5f8f231631b70ab"
+        },
+        {
+          "headline": "Nebius Sinks 7% as Chip Export Curbs Overshadow $778 Million Israel Deal: \u201cCritical Milestone\u201d",
+          "url": "https://finnhub.io/api/news?id=873b135c6423142f5d831ef619b6b383661f0eca42d6b50ef7030a93e2a9697d"
+        }
+      ]
+    },
+    {
+      "symbol": "SNDK",
+      "pct": -6.22,
+      "price": 86.14,
+      "news": [
+        {
+          "headline": "Sandisk's $88.9 Billion Backlog Is 91% of Its Entire Market Value",
+          "url": "https://finnhub.io/api/news?id=eef8b4bb0704d3fce5c5175007b2889088d646f16007db8a7bf65fe74a17c7e8"
+        },
+        {
+          "headline": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn\u2019t an AI Stock",
+          "url": "https://finnhub.io/api/news?id=d7005f93abc58311b92b5c07796342fbb8d0b9bd1f96c60f70fa489f60792aae"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.12,
+      "price": 341.6
+    },
+    "MSFT": {
+      "pct": -0.03,
+      "price": 458.62
+    },
+    "GOOG": {
+      "pct": 0.07,
+      "price": 286.08
+    },
+    "NFLX": {
+      "pct": 0.25,
+      "price": 63.23
+    },
+    "TSLA": {
+      "pct": 0.19,
+      "price": 392.28
+    },
+    "NVDA": {
+      "pct": -4.71,
+      "price": 134.78
+    },
+    "AMD": {
+      "pct": -5.85,
+      "price": 475.38
+    },
+    "AVGO": {
+      "pct": -2.65,
+      "price": 389.19
+    },
+    "MU": {
+      "pct": -3.21,
+      "price": 774.28
+    },
+    "INTC": {
+      "pct": -3.92,
+      "price": 56.88
+    },
+    "MRVL": {
+      "pct": -7.87,
+      "price": 161.13
+    },
+    "ARM": {
+      "pct": -5.46,
+      "price": 186.44
+    },
+    "QCOM": {
+      "pct": -2.02,
+      "price": 161.81
+    },
+    "ALAB": {
+      "pct": -7.41,
+      "price": 207.85
+    },
+    "LITE": {
+      "pct": -8.26,
+      "price": 631.92
+    },
+    "TER": {
+      "pct": -8.48,
+      "price": 223.6
+    },
+    "SNDK": {
+      "pct": -6.22,
+      "price": 86.14
+    },
+    "DRAM": {
+      "pct": -4.26,
+      "price": 40.27
+    },
+    "NOK": {
+      "pct": -2.63,
+      "price": 8.15
+    },
+    "PLTR": {
+      "pct": -0.57,
+      "price": 205.86
+    },
+    "ANET": {
+      "pct": -1.74,
+      "price": 226.65
+    },
+    "NBIS": {
+      "pct": -6.55,
+      "price": 92.86
+    },
+    "SNOW": {
+      "pct": -0.59,
+      "price": 295.17
+    },
+    "FIG": {
+      "pct": -1.45,
+      "price": 14.26
+    },
+    "UMAC": {
+      "pct": -0.9,
+      "price": 12.11
+    },
+    "RVI": {
+      "pct": -2.05,
+      "price": 17.64
+    },
+    "ROBO": {
+      "pct": -1.82,
+      "price": 71.29
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4355
+}
