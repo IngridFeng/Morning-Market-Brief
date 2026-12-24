@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T20:50:12+00:00",
+  "generated_at": "2026-12-24T20:46:08+00:00",
   "tone": {
-    "SPY": 0.69,
-    "QQQ": 1.02
+    "SPY": 0.79,
+    "QQQ": 0.53
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -11,205 +11,196 @@
   "movers_ranked": [
     {
       "symbol": "UMAC",
-      "pct": -3.72,
-      "price": 11.64,
+      "pct": 5.07,
+      "price": 12.22,
       "news": [
+        {
+          "headline": "\u2018Europe Continues to Represent a Major Growth Opportunity,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 3%. Here\u2019s What It Means for a 65-Year-Old With $150,000 in ONDS",
+          "url": "https://finnhub.io/api/news?id=8d0c1d22ea30e82204d77b046ab4c443ed230fccf4964b6088f91676242ead3e"
+        },
         {
           "headline": "Can First Breach Turn An Ammo Factory Into A Drone Business?",
           "url": "https://finnhub.io/api/news?id=deff452de86b1cfcffeec7068988245b70304f264fc33a7dc4cd1782077ecc03"
-        },
-        {
-          "headline": "Should You Bet on Comtech Despite Plummeting Share Price Returns?",
-          "url": "https://finnhub.io/api/news?id=3ab0281e66b980ce36100c32662f3e291aa1a75d2c80efff0c609c01c14042cd"
         }
       ]
     },
     {
-      "symbol": "NVDA",
-      "pct": 3.54,
-      "price": 139.7,
+      "symbol": "TER",
+      "pct": -2.65,
+      "price": 220.39,
       "news": [
         {
-          "headline": "Jensen Huang Will Start 2027 Back in Charge of Nvidia. Here's the 1 Industrial Stock I'd Buy Before the Year Begins.",
-          "url": "https://finnhub.io/api/news?id=c3ec8c10b95589d799f4c8f37073eda765b1546236139a3510415e7bd584d633"
+          "headline": "Teradyne Expands Memory Test Portfolio: Can it Beat KLAC & COHU?",
+          "url": "https://finnhub.io/api/news?id=6f770929035a6276d0b5162ccbf28f7e77ec0ffd012a831bbdc59f9e13fefe39"
         },
         {
-          "headline": "Morgan Stanley sends strong signal to Broadcom stock investors",
-          "url": "https://finnhub.io/api/news?id=2d99c745bb844c24158cc147ab402e8ee3c54d989c32ec6e1d43a42ab1168d81"
+          "headline": "Top Robotics Stocks to Add to Your Portfolio for 2027",
+          "url": "https://finnhub.io/api/news?id=2fcb4519593151fd6a80487f413bf7e1944800d9169b21c33bb4b9cfb92c6073"
         }
       ]
     },
     {
-      "symbol": "AVGO",
-      "pct": 2.65,
-      "price": 399.26,
+      "symbol": "MRVL",
+      "pct": -2.39,
+      "price": 160.64,
       "news": [
         {
-          "headline": "Morgan Stanley sends strong signal to Broadcom stock investors",
-          "url": "https://finnhub.io/api/news?id=2d99c745bb844c24158cc147ab402e8ee3c54d989c32ec6e1d43a42ab1168d81"
+          "headline": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
+          "url": "https://finnhub.io/api/news?id=425dce00a288263edf23450b6d32d2bdeec17f73679f93d699b4007006a5cfed"
         },
         {
-          "headline": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-          "url": "https://finnhub.io/api/news?id=45d861e6e07940deb9015d52f6b981565741ef691917e956a366e6abef181d21"
+          "headline": "Post Quantum Security Approval Might Change The Case For Investing In Marvell Stock (MRVL)",
+          "url": "https://finnhub.io/api/news?id=db1643054fc15efe786a38655ed78de6c199a77f2cd7445be51683611b5ee572"
         }
       ]
     },
     {
-      "symbol": "FIG",
-      "pct": -2.31,
-      "price": 13.95,
+      "symbol": "ALAB",
+      "pct": -2.3,
+      "price": 207.09,
       "news": [
         {
-          "headline": "Prediction: Figma Could Become Much More Than a Design Software Company",
-          "url": "https://finnhub.io/api/news?id=34175da0cfa6f30f7cb7abbcedb36ee3b8ed564f43c9f634d590907e626b2ad4"
+          "headline": "ALAB's Strong AI Push Fuels Revenue Growth: Can it Beat MRVL & CRDO?",
+          "url": "https://finnhub.io/api/news?id=0d660d8d4e67ff400909e46f3d5c2814c8e735d3193d84853731669a469bbbac"
         },
         {
-          "headline": "Figma vs. Fastly: Which Cloud Platform Has the Better Revenue Trend?",
-          "url": "https://finnhub.io/api/news?id=1857c87ac1576c13770dafc1fb96e2dd1bde37ad7de67ae2d283aff8b4ed1460"
+          "headline": "5 Next Generation Stocks to Buy According to Hedge Funds",
+          "url": "https://finnhub.io/api/news?id=fc7b99135b361e13a05a3d6d27cc18d39bb5aadec578c28acaa405e3b93cad98"
         }
       ]
     },
     {
-      "symbol": "ANET",
-      "pct": 2.01,
-      "price": 230.85,
-      "news": [
-        {
-          "headline": "Arista Networks Soars 19% in a Week on Jabil\u2019s AI Outlook and Nvidia\u2019s Rebound. Take Profits, or Buy More?",
-          "url": "https://finnhub.io/api/news?id=11aae0b6f2266204a5b31c9b5a46f5345eb6797f128f6f4e76f6527985543537"
-        },
-        {
-          "headline": "Arista Stock Nears Its High as AI Networking Heads Toward $7 Billion",
-          "url": "https://finnhub.io/api/news?id=1a4c47b5283cdbea6b9abe11c6aaa10059977071ff5c3d5facde16f1c3fc2e21"
-        }
-      ]
+      "symbol": "RVI",
+      "pct": -2.09,
+      "price": 17.36,
+      "news": []
     },
     {
-      "symbol": "NFLX",
-      "pct": 1.99,
-      "price": 64.46,
+      "symbol": "SNOW",
+      "pct": 1.89,
+      "price": 298.49,
       "news": [
         {
-          "headline": "Netflix Eyes Bigger Share of $99 Billion Merchandise Market",
-          "url": "https://finnhub.io/api/news?id=5d22ef43fb5968f3c4a70b63f7394e9a6406113618a47bb7dd3ce91b8af1a106"
+          "headline": "Datadog vs. Snowflake: Which Technology Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=00ccddc3a453fac9e4a1c146a2ddc9c8504dd902799697779d1ca00382b4771c"
         },
         {
-          "headline": "Prediction: Netflix Could Be the Next Big Stock Market Winner in 2027",
-          "url": "https://finnhub.io/api/news?id=a485a5aa99d55062a3af86fe3bbb255ee3daaaa86bdde1990629351c7018f348"
+          "headline": "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
+          "url": "https://finnhub.io/api/news?id=84f5ebe9b97a322674fd227743ace3ce32ce201d4b8352ab84d3397809b68be6"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": 0.31,
-      "price": 342.61
+      "pct": 0.96,
+      "price": 345.71
     },
     "MSFT": {
-      "pct": 0.16,
-      "price": 459.63
+      "pct": 1.4,
+      "price": 466.67
     },
     "GOOG": {
-      "pct": -0.29,
-      "price": 285.19
+      "pct": 1.31,
+      "price": 289.24
     },
     "NFLX": {
-      "pct": 1.99,
-      "price": 64.46
+      "pct": 1.33,
+      "price": 65.61
     },
     "TSLA": {
-      "pct": 0.44,
-      "price": 393.9
+      "pct": -0.12,
+      "price": 393.56
     },
     "NVDA": {
-      "pct": 3.54,
-      "price": 139.7
+      "pct": 0.75,
+      "price": 141.86
     },
     "AMD": {
-      "pct": 1.4,
-      "price": 482.29
+      "pct": -1.33,
+      "price": 481.14
     },
     "AVGO": {
-      "pct": 2.65,
-      "price": 399.26
+      "pct": -0.31,
+      "price": 398.42
     },
     "MU": {
-      "pct": -0.63,
-      "price": 769.04
+      "pct": -1.4,
+      "price": 760.23
     },
     "INTC": {
-      "pct": 1.16,
-      "price": 57.53
+      "pct": -1.57,
+      "price": 57.09
     },
     "MRVL": {
-      "pct": 0.66,
-      "price": 162.59
+      "pct": -2.39,
+      "price": 160.64
     },
     "ARM": {
-      "pct": -0.32,
-      "price": 186.54
+      "pct": -1.48,
+      "price": 184.82
     },
     "QCOM": {
-      "pct": 0.81,
-      "price": 163.1
+      "pct": 0.43,
+      "price": 164.89
     },
     "ALAB": {
-      "pct": 0.32,
-      "price": 209.03
+      "pct": -2.3,
+      "price": 207.09
     },
     "LITE": {
-      "pct": 1.01,
-      "price": 639.28
+      "pct": -1.8,
+      "price": 632.37
     },
     "TER": {
-      "pct": 0.05,
-      "price": 224.03
+      "pct": -2.65,
+      "price": 220.39
     },
     "SNDK": {
-      "pct": 0.64,
-      "price": 86.89
+      "pct": 0.19,
+      "price": 87.48
     },
     "DRAM": {
-      "pct": 1.22,
-      "price": 40.74
+      "pct": -1.25,
+      "price": 40.38
     },
     "NOK": {
-      "pct": 1.35,
-      "price": 8.27
+      "pct": 0,
+      "price": 8.29
     },
     "PLTR": {
-      "pct": 0.79,
-      "price": 207.38
+      "pct": 0.18,
+      "price": 208.2
     },
     "ANET": {
-      "pct": 2.01,
-      "price": 230.85
+      "pct": 1.19,
+      "price": 234.58
     },
     "NBIS": {
-      "pct": 1.83,
-      "price": 94.73
+      "pct": -0.13,
+      "price": 95.19
     },
     "SNOW": {
-      "pct": -0.4,
-      "price": 293.42
+      "pct": 1.89,
+      "price": 298.49
     },
     "FIG": {
-      "pct": -2.31,
-      "price": 13.95
+      "pct": 0.21,
+      "price": 14.14
     },
     "UMAC": {
-      "pct": -3.72,
-      "price": 11.64
+      "pct": 5.07,
+      "price": 12.22
     },
     "RVI": {
-      "pct": 0.06,
-      "price": 17.71
+      "pct": -2.09,
+      "price": 17.36
     },
     "ROBO": {
-      "pct": 0.66,
-      "price": 71.78
+      "pct": 1.53,
+      "price": 72.97
     }
   },
   "no_data": [],
-  "usd_cad": 1.4381
+  "usd_cad": 1.4364
 }
