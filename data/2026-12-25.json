@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-25T20:44:32+00:00",
+  "tone": {
+    "SPY": 0.79,
+    "QQQ": 0.53
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "UMAC",
+      "pct": 5.07,
+      "price": 12.22,
+      "news": [
+        {
+          "headline": "Ondas Soars 10% as Drone Stocks Rally and It Confirms Up to $500 Million Army Contract",
+          "url": "https://finnhub.io/api/news?id=59a215ad29d9017f98f3ff331e8283b9f03839f8c5e9b57d56fcd1158139deb7"
+        },
+        {
+          "headline": "\u2018We Continue to Invest in New Counter-Drone Technologies,\u2019 Says Ondas CEO Eric Brock. ONDS Just Rose 7% on an Army Deal Worth Up to $500 Million",
+          "url": "https://finnhub.io/api/news?id=cea71a933850527d5be1287baa42322074cc80930e0bf995ff415eb26844f394"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": -2.65,
+      "price": 220.39,
+      "news": [
+        {
+          "headline": "\u201cI\u2019m Going to Sign It\u201d: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+          "url": "https://finnhub.io/api/news?id=c9318f938749825521ed5ff6c362af0c7da829e986477d9ac5e5130de34a2552"
+        },
+        {
+          "headline": "Teradyne (TER) Stock May Trade At A Premium On Robotics Profit News",
+          "url": "https://finnhub.io/api/news?id=98a8edfa2ce8bc7b2a14158d2ee8df82734ed9652b9780a556a55a550a97ab11"
+        }
+      ]
+    },
+    {
+      "symbol": "MRVL",
+      "pct": -2.39,
+      "price": 160.64,
+      "news": [
+        {
+          "headline": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
+          "url": "https://finnhub.io/api/news?id=9f5d69bd08fc77856910bd34bca5de9dfcf6962148611e23d2b337c1e4f82cab"
+        },
+        {
+          "headline": "Marvell Is Up 89% in 2026 Yet Half Off Its High. Jim Cramer Says \u201cBuy Half a Position Right Here\u201d",
+          "url": "https://finnhub.io/api/news?id=26548f3758c2f52d135717349a575145b5317ce7cd16a8ade50a8f3357366edf"
+        }
+      ]
+    },
+    {
+      "symbol": "ALAB",
+      "pct": -2.3,
+      "price": 207.09,
+      "news": [
+        {
+          "headline": "5 Stocks Jim Cramer Has Warned Are Too Expensive",
+          "url": "https://finnhub.io/api/news?id=45f4c1f6266b7a042e1ab25abc76cad71978c07ecd8f8eb55311816614aa00ff"
+        },
+        {
+          "headline": "ALAB's Strong AI Push Fuels Revenue Growth: Can it Beat MRVL & CRDO?",
+          "url": "https://finnhub.io/api/news?id=0d660d8d4e67ff400909e46f3d5c2814c8e735d3193d84853731669a469bbbac"
+        }
+      ]
+    },
+    {
+      "symbol": "RVI",
+      "pct": -2.09,
+      "price": 17.36,
+      "news": []
+    },
+    {
+      "symbol": "SNOW",
+      "pct": 1.89,
+      "price": 298.49,
+      "news": [
+        {
+          "headline": "Snowflake (SNOW) Stock Looks Fully Priced On Sales",
+          "url": "https://finnhub.io/api/news?id=21823ed33f9e5a61c5c68e02ea8668a1af51d2cec11dc04795e2f87dfa1f670d"
+        },
+        {
+          "headline": "Is Snowflake (SNOW) Undervalued As AI Adoption And Earnings Estimates Improve?",
+          "url": "https://finnhub.io/api/news?id=2ad2715056a2f35f85db516f242749650c8ab6e301319a66d43d3d5bbd5d6a61"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": 0.96,
+      "price": 345.71
+    },
+    "MSFT": {
+      "pct": 1.4,
+      "price": 466.67
+    },
+    "GOOG": {
+      "pct": 1.31,
+      "price": 289.24
+    },
+    "NFLX": {
+      "pct": 1.33,
+      "price": 65.61
+    },
+    "TSLA": {
+      "pct": -0.12,
+      "price": 393.56
+    },
+    "NVDA": {
+      "pct": 0.75,
+      "price": 141.86
+    },
+    "AMD": {
+      "pct": -1.33,
+      "price": 481.14
+    },
+    "AVGO": {
+      "pct": -0.31,
+      "price": 398.42
+    },
+    "MU": {
+      "pct": -1.4,
+      "price": 760.23
+    },
+    "INTC": {
+      "pct": -1.57,
+      "price": 57.09
+    },
+    "MRVL": {
+      "pct": -2.39,
+      "price": 160.64
+    },
+    "ARM": {
+      "pct": -1.48,
+      "price": 184.82
+    },
+    "QCOM": {
+      "pct": 0.43,
+      "price": 164.89
+    },
+    "ALAB": {
+      "pct": -2.3,
+      "price": 207.09
+    },
+    "LITE": {
+      "pct": -1.8,
+      "price": 632.37
+    },
+    "TER": {
+      "pct": -2.65,
+      "price": 220.39
+    },
+    "SNDK": {
+      "pct": 0.19,
+      "price": 87.48
+    },
+    "DRAM": {
+      "pct": -1.25,
+      "price": 40.38
+    },
+    "NOK": {
+      "pct": 0,
+      "price": 8.29
+    },
+    "PLTR": {
+      "pct": 0.18,
+      "price": 208.2
+    },
+    "ANET": {
+      "pct": 1.19,
+      "price": 234.58
+    },
+    "NBIS": {
+      "pct": -0.13,
+      "price": 95.19
+    },
+    "SNOW": {
+      "pct": 1.89,
+      "price": 298.49
+    },
+    "FIG": {
+      "pct": 0.21,
+      "price": 14.14
+    },
+    "UMAC": {
+      "pct": 5.07,
+      "price": 12.22
+    },
+    "RVI": {
+      "pct": -2.09,
+      "price": 17.36
+    },
+    "ROBO": {
+      "pct": 1.53,
+      "price": 72.97
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4364
+}
