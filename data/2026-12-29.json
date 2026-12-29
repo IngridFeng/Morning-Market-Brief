@@ -1,0 +1,206 @@
+{
+  "generated_at": "2026-12-29T00:15:39+00:00",
+  "tone": {
+    "SPY": -0.22,
+    "QQQ": -0.32
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "TER",
+      "pct": 3.5,
+      "price": 228.06,
+      "news": [
+        {
+          "headline": "MKSI vs. TER: Which Stock Is the Better Value Option?",
+          "url": "https://finnhub.io/api/news?id=ecf2d865cc0db244b44cc5d4fa4bd7be16b35fc1909b80bd34f4f4cfc266e5e1"
+        },
+        {
+          "headline": "Chip Earnings Face a Breadth Test as Semiconductor Rebound Stays Selective",
+          "url": "https://finnhub.io/api/news?id=5d28f3b5fcefa1cbeea30faf89b0e0854084a7a372c6ea2cb15427e64a39f50b"
+        }
+      ]
+    },
+    {
+      "symbol": "RVI",
+      "pct": -2.42,
+      "price": 16.93,
+      "news": []
+    },
+    {
+      "symbol": "INTC",
+      "pct": 2.4,
+      "price": 58.44,
+      "news": [
+        {
+          "headline": "Semiconductor stocks just had their wildest year since the dot-com bust",
+          "url": "https://finnhub.io/api/news?id=6b5874c35a89f082566eade65921295df7b2bc0767d3676fb929551903d5cce3"
+        },
+        {
+          "headline": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
+          "url": "https://finnhub.io/api/news?id=545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74"
+        }
+      ]
+    },
+    {
+      "symbol": "TSLA",
+      "pct": -1.95,
+      "price": 385.83,
+      "news": [
+        {
+          "headline": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
+          "url": "https://finnhub.io/api/news?id=f2c6b816aa990f2f51acabd0e4983075b9ce048c09d27be811ab5f03c5404c89"
+        },
+        {
+          "headline": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs Weigh on Tech",
+          "url": "https://finnhub.io/api/news?id=eab535bebe6ac08fc985c1beda2c1352c49401e96e1fde1193fb27f1ec73ee0b"
+        }
+      ]
+    },
+    {
+      "symbol": "MU",
+      "pct": -1.83,
+      "price": 746.26,
+      "news": [
+        {
+          "headline": "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027",
+          "url": "https://finnhub.io/api/news?id=18ddfec2b07998fb52426ef534c45c7953754541f1ce04bbd34beb5c47f8c651"
+        },
+        {
+          "headline": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
+          "url": "https://finnhub.io/api/news?id=bf5bb9e35a1b73be574edc6cd2fc124e2460086909a62f4492321f2ba7a4f3e7"
+        }
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "pct": -1.51,
+      "price": 64.6,
+      "news": [
+        {
+          "headline": "Is Netflix Stock Cheap Enough To Buy Yet?",
+          "url": "https://finnhub.io/api/news?id=8a173983e43611e9ef83f7a87d0bed80b785cbe594e88b566b04ad5832f9270a"
+        },
+        {
+          "headline": "Michael Burry sees 2 red flags behind your Netflix bill",
+          "url": "https://finnhub.io/api/news?id=1d0759f51fc4c7499b811cd7e40c121d3b5dad90a1bf124a29ebdd15fc013f56"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.55,
+      "price": 343.76
+    },
+    "MSFT": {
+      "pct": -0.62,
+      "price": 463.73
+    },
+    "GOOG": {
+      "pct": -1.19,
+      "price": 285.76
+    },
+    "NFLX": {
+      "pct": -1.51,
+      "price": 64.6
+    },
+    "TSLA": {
+      "pct": -1.95,
+      "price": 385.83
+    },
+    "NVDA": {
+      "pct": 0.01,
+      "price": 141.85
+    },
+    "AMD": {
+      "pct": 0.63,
+      "price": 484.13
+    },
+    "AVGO": {
+      "pct": 1.44,
+      "price": 404.12
+    },
+    "MU": {
+      "pct": -1.83,
+      "price": 746.26
+    },
+    "INTC": {
+      "pct": 2.4,
+      "price": 58.44
+    },
+    "MRVL": {
+      "pct": 0.81,
+      "price": 161.91
+    },
+    "ARM": {
+      "pct": 1.26,
+      "price": 187.12
+    },
+    "QCOM": {
+      "pct": -0.27,
+      "price": 164.41
+    },
+    "ALAB": {
+      "pct": 0.87,
+      "price": 208.85
+    },
+    "LITE": {
+      "pct": 0.19,
+      "price": 633.54
+    },
+    "TER": {
+      "pct": 3.5,
+      "price": 228.06
+    },
+    "SNDK": {
+      "pct": 0.27,
+      "price": 87.7
+    },
+    "DRAM": {
+      "pct": -0.99,
+      "price": 39.97
+    },
+    "NOK": {
+      "pct": -0.6,
+      "price": 8.23
+    },
+    "PLTR": {
+      "pct": -0.64,
+      "price": 206.82
+    },
+    "ANET": {
+      "pct": 0.06,
+      "price": 234.69
+    },
+    "NBIS": {
+      "pct": -1.38,
+      "price": 93.86
+    },
+    "SNOW": {
+      "pct": 1.29,
+      "price": 302.31
+    },
+    "FIG": {
+      "pct": 0.21,
+      "price": 14.16
+    },
+    "UMAC": {
+      "pct": 0.9,
+      "price": 12.32
+    },
+    "RVI": {
+      "pct": -2.42,
+      "price": 16.93
+    },
+    "ROBO": {
+      "pct": -1.32,
+      "price": 71.99
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.435
+}
