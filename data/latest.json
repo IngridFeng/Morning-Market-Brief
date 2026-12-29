@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T00:15:39+00:00",
+  "generated_at": "2026-12-29T21:53:24+00:00",
   "tone": {
-    "SPY": -0.22,
-    "QQQ": -0.32
+    "SPY": -0.31,
+    "QQQ": -0.58
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,197 +10,202 @@
   },
   "movers_ranked": [
     {
-      "symbol": "TER",
-      "pct": 3.5,
-      "price": 228.06,
+      "symbol": "ALAB",
+      "pct": -5.31,
+      "price": 197.75,
       "news": [
         {
-          "headline": "MKSI vs. TER: Which Stock Is the Better Value Option?",
-          "url": "https://finnhub.io/api/news?id=ecf2d865cc0db244b44cc5d4fa4bd7be16b35fc1909b80bd34f4f4cfc266e5e1"
+          "headline": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
+          "url": "https://finnhub.io/api/news?id=5b98785218d2ed333f645a7d270f08a73152066333ac7e2524ce43f718baf3b4"
         },
         {
-          "headline": "Chip Earnings Face a Breadth Test as Semiconductor Rebound Stays Selective",
-          "url": "https://finnhub.io/api/news?id=5d28f3b5fcefa1cbeea30faf89b0e0854084a7a372c6ea2cb15427e64a39f50b"
-        }
-      ]
-    },
-    {
-      "symbol": "RVI",
-      "pct": -2.42,
-      "price": 16.93,
-      "news": []
-    },
-    {
-      "symbol": "INTC",
-      "pct": 2.4,
-      "price": 58.44,
-      "news": [
-        {
-          "headline": "Semiconductor stocks just had their wildest year since the dot-com bust",
-          "url": "https://finnhub.io/api/news?id=6b5874c35a89f082566eade65921295df7b2bc0767d3676fb929551903d5cce3"
-        },
-        {
-          "headline": "Intel's Data Center Sales Jumped 78%, but Its Forecast Points Lower",
-          "url": "https://finnhub.io/api/news?id=545859deee1c6116f4c5e41d1b951d8d4159d6bd3c4d8c4181366d2b9d499f74"
-        }
-      ]
-    },
-    {
-      "symbol": "TSLA",
-      "pct": -1.95,
-      "price": 385.83,
-      "news": [
-        {
-          "headline": "Musk: \u201cChina Is Making a Lot of Smart Moves\u201d on Solar. Tesla\u2019s 100GW Factory Has to Catch Up",
-          "url": "https://finnhub.io/api/news?id=f2c6b816aa990f2f51acabd0e4983075b9ce048c09d27be811ab5f03c5404c89"
-        },
-        {
-          "headline": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs Weigh on Tech",
-          "url": "https://finnhub.io/api/news?id=eab535bebe6ac08fc985c1beda2c1352c49401e96e1fde1193fb27f1ec73ee0b"
+          "headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+          "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f"
         }
       ]
     },
     {
       "symbol": "MU",
-      "pct": -1.83,
-      "price": 746.26,
+      "pct": -4.54,
+      "price": 712.35,
       "news": [
         {
-          "headline": "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027",
-          "url": "https://finnhub.io/api/news?id=18ddfec2b07998fb52426ef534c45c7953754541f1ce04bbd34beb5c47f8c651"
+          "headline": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
+          "url": "https://finnhub.io/api/news?id=9d098bbc4ca98caad20c6c43ed5e41315c6022d9e94b2fe818d6f2b3afe9b22b"
         },
         {
-          "headline": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
-          "url": "https://finnhub.io/api/news?id=bf5bb9e35a1b73be574edc6cd2fc124e2460086909a62f4492321f2ba7a4f3e7"
+          "headline": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
+          "url": "https://finnhub.io/api/news?id=70bbb625d1532e66fb3cbfca6ec8bb72d6c483793643f619ce1bdd5267e3e5f9"
         }
       ]
     },
     {
-      "symbol": "NFLX",
-      "pct": -1.51,
-      "price": 64.6,
+      "symbol": "ARM",
+      "pct": -3.92,
+      "price": 179.79,
       "news": [
         {
-          "headline": "Is Netflix Stock Cheap Enough To Buy Yet?",
-          "url": "https://finnhub.io/api/news?id=8a173983e43611e9ef83f7a87d0bed80b785cbe594e88b566b04ad5832f9270a"
+          "headline": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
+          "url": "https://finnhub.io/api/news?id=61f405ffdcb7bf701f12780a9d7807a791262dcd4eeb560ce7254a6483df891a"
         },
         {
-          "headline": "Michael Burry sees 2 red flags behind your Netflix bill",
-          "url": "https://finnhub.io/api/news?id=1d0759f51fc4c7499b811cd7e40c121d3b5dad90a1bf124a29ebdd15fc013f56"
+          "headline": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
+          "url": "https://finnhub.io/api/news?id=a7b97b75ff0a10bb07c09bc533a9981fb9ad77f2e3cb805fe199c48028c3b6a1"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": -3.81,
+      "price": 11.85,
+      "news": [
+        {
+          "headline": "Defense stocks little changed after US strikes Havana",
+          "url": "https://finnhub.io/api/news?id=e440ab71b0ab1b8c1f470a71f364b00e621f87fadacae695e1a903ef4e7e0140"
+        }
+      ]
+    },
+    {
+      "symbol": "TER",
+      "pct": -3.4,
+      "price": 220.31,
+      "news": [
+        {
+          "headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
+          "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f"
+        },
+        {
+          "headline": "Can FormFactor Sustain Its Gross Margin Improvement Momentum?",
+          "url": "https://finnhub.io/api/news?id=8f1e22b348c7b5ef2781eeee38559df541682950d03ecc4718493b190b5502b4"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -2.93,
+      "price": 91.11,
+      "news": [
+        {
+          "headline": "Can Oracle survive its massive AI bet?",
+          "url": "https://finnhub.io/api/news?id=7fa5a03b326ea829ee6d80f94fd940bc51e79bc084f3e1280891597698d99aa9"
+        },
+        {
+          "headline": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
+          "url": "https://finnhub.io/api/news?id=da1d7c66216bae6ffa4641f7607681fe59e850ba3110885e783a217d9a862e5f"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -0.55,
-      "price": 343.76
+      "pct": -0.1,
+      "price": 343.4
     },
     "MSFT": {
-      "pct": -0.62,
-      "price": 463.73
+      "pct": -0.41,
+      "price": 461.84
     },
     "GOOG": {
-      "pct": -1.19,
-      "price": 285.76
+      "pct": -1.4,
+      "price": 281.75
     },
     "NFLX": {
-      "pct": -1.51,
-      "price": 64.6
+      "pct": -2.43,
+      "price": 63.03
     },
     "TSLA": {
-      "pct": -1.95,
-      "price": 385.83
+      "pct": -0.41,
+      "price": 384.24
     },
     "NVDA": {
-      "pct": 0.01,
-      "price": 141.85
+      "pct": -1.23,
+      "price": 140.11
     },
     "AMD": {
-      "pct": 0.63,
-      "price": 484.13
+      "pct": -1.48,
+      "price": 476.95
     },
     "AVGO": {
-      "pct": 1.44,
-      "price": 404.12
+      "pct": -1.52,
+      "price": 397.98
     },
     "MU": {
-      "pct": -1.83,
-      "price": 746.26
+      "pct": -4.54,
+      "price": 712.35
     },
     "INTC": {
-      "pct": 2.4,
-      "price": 58.44
+      "pct": -1.61,
+      "price": 57.5
     },
     "MRVL": {
-      "pct": 0.81,
-      "price": 161.91
+      "pct": -1.41,
+      "price": 159.62
     },
     "ARM": {
-      "pct": 1.26,
-      "price": 187.12
+      "pct": -3.92,
+      "price": 179.79
     },
     "QCOM": {
-      "pct": -0.27,
-      "price": 164.41
+      "pct": -0.81,
+      "price": 163.08
     },
     "ALAB": {
-      "pct": 0.87,
-      "price": 208.85
+      "pct": -5.31,
+      "price": 197.75
     },
     "LITE": {
-      "pct": 0.19,
-      "price": 633.54
+      "pct": -1.04,
+      "price": 626.93
     },
     "TER": {
-      "pct": 3.5,
-      "price": 228.06
+      "pct": -3.4,
+      "price": 220.31
     },
     "SNDK": {
-      "pct": 0.27,
-      "price": 87.7
+      "pct": -1.35,
+      "price": 86.52
     },
     "DRAM": {
-      "pct": -0.99,
-      "price": 39.97
+      "pct": -2.5,
+      "price": 38.97
     },
     "NOK": {
-      "pct": -0.6,
-      "price": 8.23
+      "pct": 0.12,
+      "price": 8.24
     },
     "PLTR": {
-      "pct": -0.64,
-      "price": 206.82
+      "pct": 0.83,
+      "price": 208.53
     },
     "ANET": {
-      "pct": 0.06,
-      "price": 234.69
+      "pct": -0.84,
+      "price": 232.72
     },
     "NBIS": {
-      "pct": -1.38,
-      "price": 93.86
+      "pct": -2.93,
+      "price": 91.11
     },
     "SNOW": {
-      "pct": 1.29,
-      "price": 302.31
+      "pct": 0.43,
+      "price": 303.62
     },
     "FIG": {
-      "pct": 0.21,
-      "price": 14.16
+      "pct": -0.35,
+      "price": 14.11
     },
     "UMAC": {
-      "pct": 0.9,
-      "price": 12.32
+      "pct": -3.81,
+      "price": 11.85
     },
     "RVI": {
-      "pct": -2.42,
-      "price": 16.93
+      "pct": -1.36,
+      "price": 16.7
     },
     "ROBO": {
-      "pct": -1.32,
-      "price": 71.99
+      "pct": -0.76,
+      "price": 71.44
     }
   },
   "no_data": [],
-  "usd_cad": 1.435
+  "usd_cad": 1.4384
 }
