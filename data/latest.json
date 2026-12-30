@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T21:53:24+00:00",
+  "generated_at": "2026-12-30T23:50:18+00:00",
   "tone": {
-    "SPY": -0.31,
-    "QQQ": -0.58
+    "SPY": -0.9,
+    "QQQ": -0.75
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,54 +10,50 @@
   },
   "movers_ranked": [
     {
-      "symbol": "ALAB",
-      "pct": -5.31,
-      "price": 197.75,
+      "symbol": "DRAM",
+      "pct": -3.28,
+      "price": 37.69,
       "news": [
         {
-          "headline": "Astera Labs Is Down 58% From Its June High. What Will It Take to Get Back to $490?",
-          "url": "https://finnhub.io/api/news?id=5b98785218d2ed333f645a7d270f08a73152066333ac7e2524ce43f718baf3b4"
+          "headline": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 \u2014 Wall Street Sees Another 140% Upside",
+          "url": "https://finnhub.io/api/news?id=a250d65f6e1bd634d63dbd56565aa5b3f4ab2b0f6ead05ec206f40de234c47c5"
         },
         {
-          "headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
-          "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f"
+          "headline": "2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade",
+          "url": "https://finnhub.io/api/news?id=14068047c43ce278e7b9caa9b31cf919daba8686529cbb1d459311052a5f6910"
         }
       ]
     },
     {
-      "symbol": "MU",
-      "pct": -4.54,
-      "price": 712.35,
+      "symbol": "NBIS",
+      "pct": -3.19,
+      "price": 88.2,
       "news": [
         {
-          "headline": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
-          "url": "https://finnhub.io/api/news?id=9d098bbc4ca98caad20c6c43ed5e41315c6022d9e94b2fe818d6f2b3afe9b22b"
+          "headline": "Musk: SpaceX Now Runs \u201cOver 1.2M Blackwells.\u201d Nvidia\u2019s Would-Be Biggest Buyer Isn\u2019t Slowing",
+          "url": "https://finnhub.io/api/news?id=5c167be0b8e0293449dd0701172612400c1c47495235d7e95a97c40c8e74c32e"
         },
         {
-          "headline": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
-          "url": "https://finnhub.io/api/news?id=70bbb625d1532e66fb3cbfca6ec8bb72d6c483793643f619ce1bdd5267e3e5f9"
+          "headline": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
+          "url": "https://finnhub.io/api/news?id=43cdba117a047fdbd4da0aaf0f1e663a6a9a2b5e41e7f155ce23c033d6cf38da"
         }
       ]
     },
     {
-      "symbol": "ARM",
-      "pct": -3.92,
-      "price": 179.79,
+      "symbol": "RVI",
+      "pct": -3.17,
+      "price": 16.17,
       "news": [
         {
-          "headline": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
-          "url": "https://finnhub.io/api/news?id=61f405ffdcb7bf701f12780a9d7807a791262dcd4eeb560ce7254a6483df891a"
-        },
-        {
-          "headline": "Arm Holdings Is Down 59% From Its June High. What Will It Take to Get Back to $450?",
-          "url": "https://finnhub.io/api/news?id=a7b97b75ff0a10bb07c09bc533a9981fb9ad77f2e3cb805fe199c48028c3b6a1"
+          "headline": "Weekly Closed-End Fund Roundup (December 20, 2026)",
+          "url": "https://finnhub.io/api/news?id=c8270342c3f6e65ccfb13a274040bf06ba8e2f198d704044b980c87702e37039"
         }
       ]
     },
     {
       "symbol": "UMAC",
-      "pct": -3.81,
-      "price": 11.85,
+      "pct": -2.62,
+      "price": 11.54,
       "news": [
         {
           "headline": "Defense stocks little changed after US strikes Havana",
@@ -66,146 +62,146 @@
       ]
     },
     {
-      "symbol": "TER",
-      "pct": -3.4,
-      "price": 220.31,
+      "symbol": "NVDA",
+      "pct": -2.46,
+      "price": 136.67,
       "news": [
         {
-          "headline": "TER Rides on Strong AI Infrastructure Demand: Can It Beat ALAB & KLAC?",
-          "url": "https://finnhub.io/api/news?id=6e4535ae441b021b7edb3f5a48dc7804c5bbe8f19e06ffc019c95339e6ab0c9f"
+          "headline": "How major US stock indexes fared Wednesday 12/30/2026",
+          "url": "https://finnhub.io/api/news?id=9a51b1290b364b83c5012bb5fd675fc92655048d146da029c23b32709dd38d3c"
         },
         {
-          "headline": "Can FormFactor Sustain Its Gross Margin Improvement Momentum?",
-          "url": "https://finnhub.io/api/news?id=8f1e22b348c7b5ef2781eeee38559df541682950d03ecc4718493b190b5502b4"
+          "headline": "Longtime fund manager offers blunt market opinion for 2027",
+          "url": "https://finnhub.io/api/news?id=eb2259a59f9468bd8c586f399371d479cbdb6ec7e913bf5ca5e85645261d8332"
         }
       ]
     },
     {
-      "symbol": "NBIS",
-      "pct": -2.93,
-      "price": 91.11,
+      "symbol": "ARM",
+      "pct": -2.44,
+      "price": 175.4,
       "news": [
         {
-          "headline": "Can Oracle survive its massive AI bet?",
-          "url": "https://finnhub.io/api/news?id=7fa5a03b326ea829ee6d80f94fd940bc51e79bc084f3e1280891597698d99aa9"
+          "headline": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
+          "url": "https://finnhub.io/api/news?id=412221e07ec2249ba333aa828f978a1b57c5a71ca46317a00cdf3798d4abbc36"
         },
         {
-          "headline": "OpenAI Is Reportedly Missing Its Targets, and CoreWeave Stock Shrugged It Off",
-          "url": "https://finnhub.io/api/news?id=da1d7c66216bae6ffa4641f7607681fe59e850ba3110885e783a217d9a862e5f"
+          "headline": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
+          "url": "https://finnhub.io/api/news?id=e0ce52b15263a7e848047c6b9c74d4e1d7fa9d5fd4b1dc922bc95839b2b97c2c"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -0.1,
-      "price": 343.4
+      "pct": -1.0,
+      "price": 339.98
     },
     "MSFT": {
-      "pct": -0.41,
-      "price": 461.84
+      "pct": 0.07,
+      "price": 462.17
     },
     "GOOG": {
-      "pct": -1.4,
-      "price": 281.75
+      "pct": -1.19,
+      "price": 278.39
     },
     "NFLX": {
-      "pct": -2.43,
-      "price": 63.03
+      "pct": -1.19,
+      "price": 62.28
     },
     "TSLA": {
-      "pct": -0.41,
-      "price": 384.24
+      "pct": 0.86,
+      "price": 387.54
     },
     "NVDA": {
-      "pct": -1.23,
-      "price": 140.11
+      "pct": -2.46,
+      "price": 136.67
     },
     "AMD": {
-      "pct": -1.48,
-      "price": 476.95
+      "pct": -0.82,
+      "price": 473.05
     },
     "AVGO": {
-      "pct": -1.52,
-      "price": 397.98
+      "pct": -1.08,
+      "price": 393.69
     },
     "MU": {
-      "pct": -4.54,
-      "price": 712.35
+      "pct": -1.98,
+      "price": 698.22
     },
     "INTC": {
-      "pct": -1.61,
-      "price": 57.5
+      "pct": -1.62,
+      "price": 56.57
     },
     "MRVL": {
-      "pct": -1.41,
-      "price": 159.62
+      "pct": -1.04,
+      "price": 157.96
     },
     "ARM": {
-      "pct": -3.92,
-      "price": 179.79
+      "pct": -2.44,
+      "price": 175.4
     },
     "QCOM": {
-      "pct": -0.81,
-      "price": 163.08
+      "pct": -1.66,
+      "price": 160.38
     },
     "ALAB": {
-      "pct": -5.31,
-      "price": 197.75
+      "pct": -1.38,
+      "price": 195.03
     },
     "LITE": {
       "pct": -1.04,
-      "price": 626.93
+      "price": 620.41
     },
     "TER": {
-      "pct": -3.4,
-      "price": 220.31
+      "pct": -1.42,
+      "price": 217.18
     },
     "SNDK": {
-      "pct": -1.35,
-      "price": 86.52
+      "pct": -1.12,
+      "price": 85.55
     },
     "DRAM": {
-      "pct": -2.5,
-      "price": 38.97
+      "pct": -3.28,
+      "price": 37.69
     },
     "NOK": {
-      "pct": 0.12,
-      "price": 8.24
+      "pct": 0.24,
+      "price": 8.26
     },
     "PLTR": {
-      "pct": 0.83,
-      "price": 208.53
+      "pct": 2.11,
+      "price": 212.92
     },
     "ANET": {
-      "pct": -0.84,
-      "price": 232.72
+      "pct": 0.22,
+      "price": 233.24
     },
     "NBIS": {
-      "pct": -2.93,
-      "price": 91.11
+      "pct": -3.19,
+      "price": 88.2
     },
     "SNOW": {
-      "pct": 0.43,
-      "price": 303.62
+      "pct": 1.08,
+      "price": 306.89
     },
     "FIG": {
-      "pct": -0.35,
-      "price": 14.11
+      "pct": -1.56,
+      "price": 13.89
     },
     "UMAC": {
-      "pct": -3.81,
-      "price": 11.85
+      "pct": -2.62,
+      "price": 11.54
     },
     "RVI": {
-      "pct": -1.36,
-      "price": 16.7
+      "pct": -3.17,
+      "price": 16.17
     },
     "ROBO": {
-      "pct": -0.76,
-      "price": 71.44
+      "pct": -1.06,
+      "price": 70.68
     }
   },
   "no_data": [],
-  "usd_cad": 1.4384
+  "usd_cad": 1.4441
 }
