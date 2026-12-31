@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T23:50:18+00:00",
+  "generated_at": "2026-12-31T21:28:51+00:00",
   "tone": {
-    "SPY": -0.9,
-    "QQQ": -0.75
+    "SPY": -0.85,
+    "QQQ": -1.06
   },
   "tone_labels": {
     "SPY": "S&P 500",
@@ -10,198 +10,197 @@
   },
   "movers_ranked": [
     {
-      "symbol": "DRAM",
-      "pct": -3.28,
-      "price": 37.69,
+      "symbol": "MU",
+      "pct": -2.61,
+      "price": 680.03,
       "news": [
         {
-          "headline": "This Memory Underdog Has Crushed MU, WDC, DRAM In 2026 \u2014 Wall Street Sees Another 140% Upside",
-          "url": "https://finnhub.io/api/news?id=a250d65f6e1bd634d63dbd56565aa5b3f4ab2b0f6ead05ec206f40de234c47c5"
+          "headline": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
+          "url": "https://finnhub.io/api/news?id=936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2"
         },
         {
-          "headline": "2027 Outlook: The Market Is Pessimistic On The Wrong Side Of The AI Trade",
-          "url": "https://finnhub.io/api/news?id=14068047c43ce278e7b9caa9b31cf919daba8686529cbb1d459311052a5f6910"
+          "headline": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+          "url": "https://finnhub.io/api/news?id=a8e03858b456f979d71c0a3de774bc7a6514a92a19affe283373da895176c6b6"
         }
       ]
     },
     {
       "symbol": "NBIS",
-      "pct": -3.19,
-      "price": 88.2,
+      "pct": -2.56,
+      "price": 85.94,
       "news": [
         {
-          "headline": "Musk: SpaceX Now Runs \u201cOver 1.2M Blackwells.\u201d Nvidia\u2019s Would-Be Biggest Buyer Isn\u2019t Slowing",
-          "url": "https://finnhub.io/api/news?id=5c167be0b8e0293449dd0701172612400c1c47495235d7e95a97c40c8e74c32e"
+          "headline": "Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?",
+          "url": "https://finnhub.io/api/news?id=df93d328fd2ead4413613b3c5f398b2f89e4698d933204fd08a32b8454468292"
         },
         {
-          "headline": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
-          "url": "https://finnhub.io/api/news?id=43cdba117a047fdbd4da0aaf0f1e663a6a9a2b5e41e7f155ce23c033d6cf38da"
-        }
-      ]
-    },
-    {
-      "symbol": "RVI",
-      "pct": -3.17,
-      "price": 16.17,
-      "news": [
-        {
-          "headline": "Weekly Closed-End Fund Roundup (December 20, 2026)",
-          "url": "https://finnhub.io/api/news?id=c8270342c3f6e65ccfb13a274040bf06ba8e2f198d704044b980c87702e37039"
+          "headline": "Leopold Aschenbrenner Sold Every Nebius Share but Held $333 Million in Call Options at Sept. 30. It\u2019s Down 63% Since",
+          "url": "https://finnhub.io/api/news?id=3ac13a39944c6247c284c4e3cfa7208e0e67f776930b5ba3a652aa3f05bb6810"
         }
       ]
     },
     {
       "symbol": "UMAC",
-      "pct": -2.62,
-      "price": 11.54,
+      "pct": -2.43,
+      "price": 11.26,
+      "news": []
+    },
+    {
+      "symbol": "LITE",
+      "pct": -2.41,
+      "price": 605.44,
       "news": [
         {
-          "headline": "Defense stocks little changed after US strikes Havana",
-          "url": "https://finnhub.io/api/news?id=e440ab71b0ab1b8c1f470a71f364b00e621f87fadacae695e1a903ef4e7e0140"
+          "headline": "This Technology Stock Could Be Approaching a Major Turning Point",
+          "url": "https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70"
+        },
+        {
+          "headline": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027",
+          "url": "https://finnhub.io/api/news?id=63ed0ce71001159fa2a457fc0390bb698c99037921cd55df5fd884a5ecc7bea0"
         }
       ]
     },
     {
-      "symbol": "NVDA",
-      "pct": -2.46,
-      "price": 136.67,
+      "symbol": "ANET",
+      "pct": -2.24,
+      "price": 228.02,
       "news": [
         {
-          "headline": "How major US stock indexes fared Wednesday 12/30/2026",
-          "url": "https://finnhub.io/api/news?id=9a51b1290b364b83c5012bb5fd675fc92655048d146da029c23b32709dd38d3c"
+          "headline": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
+          "url": "https://finnhub.io/api/news?id=c73c30c0c0f18129a15c5bcfde4d6fea6eb53b303792d060d62829a7c1da370d"
         },
         {
-          "headline": "Longtime fund manager offers blunt market opinion for 2027",
-          "url": "https://finnhub.io/api/news?id=eb2259a59f9468bd8c586f399371d479cbdb6ec7e913bf5ca5e85645261d8332"
+          "headline": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
+          "url": "https://finnhub.io/api/news?id=936abf445815f7e7f40fa86dc1da887b5b4e2b2083a4ec163cc3e328d5bc118e"
         }
       ]
     },
     {
       "symbol": "ARM",
-      "pct": -2.44,
-      "price": 175.4,
+      "pct": -2.19,
+      "price": 171.56,
       "news": [
+        {
+          "headline": "Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
+          "url": "https://finnhub.io/api/news?id=a0f2f4786cdb22cf2937ad992515d1fb1c2895708f59f83e2dbd34bfac7b9b6d"
+        },
         {
           "headline": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
           "url": "https://finnhub.io/api/news?id=412221e07ec2249ba333aa828f978a1b57c5a71ca46317a00cdf3798d4abbc36"
-        },
-        {
-          "headline": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
-          "url": "https://finnhub.io/api/news?id=e0ce52b15263a7e848047c6b9c74d4e1d7fa9d5fd4b1dc922bc95839b2b97c2c"
         }
       ]
     }
   ],
   "watchlist": {
     "AAPL": {
-      "pct": -1.0,
-      "price": 339.98
+      "pct": -0.78,
+      "price": 337.33
     },
     "MSFT": {
-      "pct": 0.07,
-      "price": 462.17
+      "pct": -1.05,
+      "price": 457.31
     },
     "GOOG": {
-      "pct": -1.19,
-      "price": 278.39
+      "pct": -0.26,
+      "price": 277.68
     },
     "NFLX": {
-      "pct": -1.19,
-      "price": 62.28
+      "pct": 0.1,
+      "price": 62.34
     },
     "TSLA": {
-      "pct": 0.86,
-      "price": 387.54
+      "pct": 0.63,
+      "price": 389.99
     },
     "NVDA": {
-      "pct": -2.46,
-      "price": 136.67
+      "pct": -1.33,
+      "price": 134.85
     },
     "AMD": {
-      "pct": -0.82,
-      "price": 473.05
+      "pct": -1.41,
+      "price": 466.37
     },
     "AVGO": {
-      "pct": -1.08,
-      "price": 393.69
+      "pct": -1.74,
+      "price": 386.85
     },
     "MU": {
-      "pct": -1.98,
-      "price": 698.22
+      "pct": -2.61,
+      "price": 680.03
     },
     "INTC": {
-      "pct": -1.62,
-      "price": 56.57
+      "pct": -1.86,
+      "price": 55.52
     },
     "MRVL": {
-      "pct": -1.04,
-      "price": 157.96
+      "pct": -1.53,
+      "price": 155.54
     },
     "ARM": {
-      "pct": -2.44,
-      "price": 175.4
+      "pct": -2.19,
+      "price": 171.56
     },
     "QCOM": {
-      "pct": -1.66,
-      "price": 160.38
+      "pct": -1.31,
+      "price": 158.28
     },
     "ALAB": {
-      "pct": -1.38,
-      "price": 195.03
+      "pct": -1.02,
+      "price": 193.04
     },
     "LITE": {
-      "pct": -1.04,
-      "price": 620.41
+      "pct": -2.41,
+      "price": 605.44
     },
     "TER": {
-      "pct": -1.42,
-      "price": 217.18
+      "pct": -0.89,
+      "price": 215.25
     },
     "SNDK": {
-      "pct": -1.12,
-      "price": 85.55
+      "pct": -2.08,
+      "price": 83.77
     },
     "DRAM": {
-      "pct": -3.28,
-      "price": 37.69
+      "pct": -0.98,
+      "price": 37.32
     },
     "NOK": {
-      "pct": 0.24,
-      "price": 8.26
+      "pct": -1.21,
+      "price": 8.16
     },
     "PLTR": {
-      "pct": 2.11,
-      "price": 212.92
+      "pct": -1.12,
+      "price": 210.54
     },
     "ANET": {
-      "pct": 0.22,
-      "price": 233.24
+      "pct": -2.24,
+      "price": 228.02
     },
     "NBIS": {
-      "pct": -3.19,
-      "price": 88.2
+      "pct": -2.56,
+      "price": 85.94
     },
     "SNOW": {
-      "pct": 1.08,
-      "price": 306.89
+      "pct": 1.93,
+      "price": 312.8
     },
     "FIG": {
-      "pct": -1.56,
-      "price": 13.89
+      "pct": -1.44,
+      "price": 13.69
     },
     "UMAC": {
-      "pct": -2.62,
-      "price": 11.54
+      "pct": -2.43,
+      "price": 11.26
     },
     "RVI": {
-      "pct": -3.17,
-      "price": 16.17
+      "pct": -1.61,
+      "price": 15.91
     },
     "ROBO": {
-      "pct": -1.06,
-      "price": 70.68
+      "pct": -0.58,
+      "price": 70.27
     }
   },
   "no_data": [],
-  "usd_cad": 1.4441
+  "usd_cad": 1.4434
 }
