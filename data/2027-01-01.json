@@ -1,0 +1,211 @@
+{
+  "generated_at": "2027-01-01T21:46:28+00:00",
+  "tone": {
+    "SPY": -0.85,
+    "QQQ": -1.06
+  },
+  "tone_labels": {
+    "SPY": "S&P 500",
+    "QQQ": "Nasdaq 100"
+  },
+  "movers_ranked": [
+    {
+      "symbol": "MU",
+      "pct": -2.61,
+      "price": 680.03,
+      "news": [
+        {
+          "headline": "Micron\u2019s $250 Billion US Build \u201cWill Create 90,000 Plus Jobs,\u201d Says Its CEO. Washington Has Reason to Protect Its Margins",
+          "url": "https://finnhub.io/api/news?id=97884bd106625e10c8dce5114bddaea086455282b218a65cf3938970faf6172e"
+        },
+        {
+          "headline": "The Best Growth Stocks to Buy in 2027 With $1,000",
+          "url": "https://finnhub.io/api/news?id=735461132cc01112d271b4384af57c1e5d5d84f6213bc14b0f3561f160a9ffb7"
+        }
+      ]
+    },
+    {
+      "symbol": "NBIS",
+      "pct": -2.56,
+      "price": 85.94,
+      "news": [
+        {
+          "headline": "\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201cToo Cheap to Ignore\u201d",
+          "url": "https://finnhub.io/api/news?id=faf970ecf9515466e1c9f6cd54065346edaf33ae67e9ec5dbb04cf472eef904d"
+        },
+        {
+          "headline": "Is Nebius Group (NBIS) Undervalued Following Its Sharp Slide And Ongoing Funding Questions?",
+          "url": "https://finnhub.io/api/news?id=3022db57a4bd576a143436a691ad7d7fe71b749137ca2cba3cdb07a87733ce4f"
+        }
+      ]
+    },
+    {
+      "symbol": "UMAC",
+      "pct": -2.43,
+      "price": 11.26,
+      "news": [
+        {
+          "headline": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026",
+          "url": "https://finnhub.io/api/news?id=8f3a2ccc34df507468829fd1a9c47a79661483f25f61bec81f4dbc3e72dfcf7d"
+        }
+      ]
+    },
+    {
+      "symbol": "LITE",
+      "pct": -2.41,
+      "price": 605.44,
+      "news": [
+        {
+          "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
+          "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
+        },
+        {
+          "headline": "This Technology Stock Could Be Approaching a Major Turning Point",
+          "url": "https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70"
+        }
+      ]
+    },
+    {
+      "symbol": "ANET",
+      "pct": -2.24,
+      "price": 228.02,
+      "news": [
+        {
+          "headline": "Arista Networks (NYSE:ANET): High-Growth Leadership and Strong Momentum",
+          "url": "https://finnhub.io/api/news?id=e99e1608c66b97cff8e62f10c22acd2c731521a27e9f224908ef845c3033fc9b"
+        },
+        {
+          "headline": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+          "url": "https://finnhub.io/api/news?id=9a20a1aca27c5635206c3316f7cb992cb55fa837235c61216235c9c78818bfad"
+        }
+      ]
+    },
+    {
+      "symbol": "ARM",
+      "pct": -2.19,
+      "price": 171.56,
+      "news": [
+        {
+          "headline": "Arm: Data Center Royalties Doubles, But FCF Collapses - Down To Hold",
+          "url": "https://finnhub.io/api/news?id=a0f2f4786cdb22cf2937ad992515d1fb1c2895708f59f83e2dbd34bfac7b9b6d"
+        },
+        {
+          "headline": "Navitas Semiconductor Is Down 18% in 2026 While Arm Is Up 56%: Which Is the Better Buy?",
+          "url": "https://finnhub.io/api/news?id=412221e07ec2249ba333aa828f978a1b57c5a71ca46317a00cdf3798d4abbc36"
+        }
+      ]
+    }
+  ],
+  "watchlist": {
+    "AAPL": {
+      "pct": -0.78,
+      "price": 337.33
+    },
+    "MSFT": {
+      "pct": -1.05,
+      "price": 457.31
+    },
+    "GOOG": {
+      "pct": -0.26,
+      "price": 277.68
+    },
+    "NFLX": {
+      "pct": 0.1,
+      "price": 62.34
+    },
+    "TSLA": {
+      "pct": 0.63,
+      "price": 389.99
+    },
+    "NVDA": {
+      "pct": -1.33,
+      "price": 134.85
+    },
+    "AMD": {
+      "pct": -1.41,
+      "price": 466.37
+    },
+    "AVGO": {
+      "pct": -1.74,
+      "price": 386.85
+    },
+    "MU": {
+      "pct": -2.61,
+      "price": 680.03
+    },
+    "INTC": {
+      "pct": -1.86,
+      "price": 55.52
+    },
+    "MRVL": {
+      "pct": -1.53,
+      "price": 155.54
+    },
+    "ARM": {
+      "pct": -2.19,
+      "price": 171.56
+    },
+    "QCOM": {
+      "pct": -1.31,
+      "price": 158.28
+    },
+    "ALAB": {
+      "pct": -1.02,
+      "price": 193.04
+    },
+    "LITE": {
+      "pct": -2.41,
+      "price": 605.44
+    },
+    "TER": {
+      "pct": -0.89,
+      "price": 215.25
+    },
+    "SNDK": {
+      "pct": -2.08,
+      "price": 83.77
+    },
+    "DRAM": {
+      "pct": -0.98,
+      "price": 37.32
+    },
+    "NOK": {
+      "pct": -1.21,
+      "price": 8.16
+    },
+    "PLTR": {
+      "pct": -1.12,
+      "price": 210.54
+    },
+    "ANET": {
+      "pct": -2.24,
+      "price": 228.02
+    },
+    "NBIS": {
+      "pct": -2.56,
+      "price": 85.94
+    },
+    "SNOW": {
+      "pct": 1.93,
+      "price": 312.8
+    },
+    "FIG": {
+      "pct": -1.44,
+      "price": 13.69
+    },
+    "UMAC": {
+      "pct": -2.43,
+      "price": 11.26
+    },
+    "RVI": {
+      "pct": -1.61,
+      "price": 15.91
+    },
+    "ROBO": {
+      "pct": -0.58,
+      "price": 70.27
+    }
+  },
+  "no_data": [],
+  "usd_cad": 1.4434
+}

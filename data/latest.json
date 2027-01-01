@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:28:51+00:00",
+  "generated_at": "2027-01-01T21:46:28+00:00",
   "tone": {
     "SPY": -0.85,
     "QQQ": -1.06
@@ -15,12 +15,12 @@
       "price": 680.03,
       "news": [
         {
-          "headline": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
-          "url": "https://finnhub.io/api/news?id=936ab9e814905a6c4f97a1685ac068c64ec842d79b25329c3ba7f7167b8b21f2"
+          "headline": "Micron\u2019s $250 Billion US Build \u201cWill Create 90,000 Plus Jobs,\u201d Says Its CEO. Washington Has Reason to Protect Its Margins",
+          "url": "https://finnhub.io/api/news?id=97884bd106625e10c8dce5114bddaea086455282b218a65cf3938970faf6172e"
         },
         {
-          "headline": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
-          "url": "https://finnhub.io/api/news?id=a8e03858b456f979d71c0a3de774bc7a6514a92a19affe283373da895176c6b6"
+          "headline": "The Best Growth Stocks to Buy in 2027 With $1,000",
+          "url": "https://finnhub.io/api/news?id=735461132cc01112d271b4384af57c1e5d5d84f6213bc14b0f3561f160a9ffb7"
         }
       ]
     },
@@ -30,12 +30,12 @@
       "price": 85.94,
       "news": [
         {
-          "headline": "Sharon AI Landed a $920 Million Deal and Oaktree Money. Why Is the Stock Down?",
-          "url": "https://finnhub.io/api/news?id=df93d328fd2ead4413613b3c5f398b2f89e4698d933204fd08a32b8454468292"
+          "headline": "\u201cBig Short\u201d Steve Eisman Warned CoreWeave Could Go Bankrupt\u2014Brad Gerstner Just Called It \u201cToo Cheap to Ignore\u201d",
+          "url": "https://finnhub.io/api/news?id=faf970ecf9515466e1c9f6cd54065346edaf33ae67e9ec5dbb04cf472eef904d"
         },
         {
-          "headline": "Leopold Aschenbrenner Sold Every Nebius Share but Held $333 Million in Call Options at Sept. 30. It\u2019s Down 63% Since",
-          "url": "https://finnhub.io/api/news?id=3ac13a39944c6247c284c4e3cfa7208e0e67f776930b5ba3a652aa3f05bb6810"
+          "headline": "Is Nebius Group (NBIS) Undervalued Following Its Sharp Slide And Ongoing Funding Questions?",
+          "url": "https://finnhub.io/api/news?id=3022db57a4bd576a143436a691ad7d7fe71b749137ca2cba3cdb07a87733ce4f"
         }
       ]
     },
@@ -43,7 +43,12 @@
       "symbol": "UMAC",
       "pct": -2.43,
       "price": 11.26,
-      "news": []
+      "news": [
+        {
+          "headline": "Red Cat Slides 5% as a Shareholder Lawsuit Deadline Nears, Leaving the Drone Maker Down 73% in 2026",
+          "url": "https://finnhub.io/api/news?id=8f3a2ccc34df507468829fd1a9c47a79661483f25f61bec81f4dbc3e72dfcf7d"
+        }
+      ]
     },
     {
       "symbol": "LITE",
@@ -51,12 +56,12 @@
       "price": 605.44,
       "news": [
         {
-          "headline": "This Technology Stock Could Be Approaching a Major Turning Point",
-          "url": "https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70"
+          "headline": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
+          "url": "https://finnhub.io/api/news?id=a795861584f57670ca4a0cb0dca8522490553fd45b60b81ef8502f92db0e34c2"
         },
         {
-          "headline": "Prediction: This Tiny AI Infrastructure Stock Could Be a Big Winner in 2027",
-          "url": "https://finnhub.io/api/news?id=63ed0ce71001159fa2a457fc0390bb698c99037921cd55df5fd884a5ecc7bea0"
+          "headline": "This Technology Stock Could Be Approaching a Major Turning Point",
+          "url": "https://finnhub.io/api/news?id=735d1860eff9d75bc7ab971b4caa851ca85ab5fd2893149a8907c8ade7643d70"
         }
       ]
     },
@@ -66,12 +71,12 @@
       "price": 228.02,
       "news": [
         {
-          "headline": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
-          "url": "https://finnhub.io/api/news?id=c73c30c0c0f18129a15c5bcfde4d6fea6eb53b303792d060d62829a7c1da370d"
+          "headline": "Arista Networks (NYSE:ANET): High-Growth Leadership and Strong Momentum",
+          "url": "https://finnhub.io/api/news?id=e99e1608c66b97cff8e62f10c22acd2c731521a27e9f224908ef845c3033fc9b"
         },
         {
-          "headline": "Arista Networks vs. ServiceNow: Which Technology Stock Is a Better Buy for 2027?",
-          "url": "https://finnhub.io/api/news?id=936abf445815f7e7f40fa86dc1da887b5b4e2b2083a4ec163cc3e328d5bc118e"
+          "headline": "Arista Networks (ANET) Dips More Than Broader Market: What You Should Know",
+          "url": "https://finnhub.io/api/news?id=9a20a1aca27c5635206c3316f7cb992cb55fa837235c61216235c9c78818bfad"
         }
       ]
     },
